@@ -1,0 +1,2831 @@
+[0m12:20:38.267304 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x106cf5760>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1073a6120>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1073a5cd0>]}
+
+
+============================== 12:20:38.271072 | 0874babe-8ebb-48b0-b94e-69d9209d7f54 ==============================
+[0m12:20:38.271072 [info ] [MainThread]: Running with dbt=1.11.11
+[0m12:20:38.271403 [debug] [MainThread]: running dbt with arguments {'log_cache_events': 'False', 'write_json': 'True', 'target_path': 'None', 'log_format': 'default', 'introspect': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'partial_parse': 'True', 'empty': 'False', 'log_path': '/Users/yohan/cours/M2 (Ynov)/ETL/Projet 2/dbt_project/logs', 'invocation_command': 'dbt run', 'static_parser': 'True', 'send_anonymous_usage_stats': 'True', 'indirect_selection': 'eager', 'fail_fast': 'False', 'use_experimental_parser': 'False', 'use_colors': 'True', 'printer_width': '80', 'debug': 'False', 'cache_selected_only': 'False', 'profiles_dir': '/Users/yohan/cours/M2 (Ynov)/ETL/Projet 2/dbt_project', 'version_check': 'True', 'warn_error': 'None', 'no_print': 'None', 'quiet': 'False'}
+[0m12:20:39.465841 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '0874babe-8ebb-48b0-b94e-69d9209d7f54', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10497efc0>]}
+[0m12:20:39.493346 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '0874babe-8ebb-48b0-b94e-69d9209d7f54', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1074358e0>]}
+[0m12:20:39.494574 [info ] [MainThread]: Registered adapter: duckdb=1.10.1
+[0m12:20:39.608027 [debug] [MainThread]: checksum: 30a8cc8fdcbf66701b0944d4ccce3fa46dd04b61e5df68b9f16d57b2e0e3f0be, vars: {}, profile: , target: , version: 1.11.11
+[0m12:20:39.608459 [info ] [MainThread]: Unable to do partial parsing because saved manifest not found. Starting full parse.
+[0m12:20:39.608652 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'partial_parser', 'label': '0874babe-8ebb-48b0-b94e-69d9209d7f54', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1074ab9e0>]}
+[0m12:20:40.127910 [warn ] [MainThread]: [[33mWARNING[0m][MissingArgumentsPropertyInGenericTestDeprecation]: Deprecated
+functionality
+Found top-level arguments to test `accepted_values` defined on 'raw_turns' in
+package 'prisoner_dilemma' (models/schema.yml). Arguments to generic tests
+should be nested under the `arguments` property.
+[0m12:20:40.128286 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'deprecation', 'label': '0874babe-8ebb-48b0-b94e-69d9209d7f54', 'property_': 'warn', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x107a5b230>]}
+[0m12:20:40.217421 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '0874babe-8ebb-48b0-b94e-69d9209d7f54', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x107aac440>]}
+[0m12:20:40.257974 [debug] [MainThread]: Wrote artifact WritableManifest to /Users/yohan/cours/M2 (Ynov)/ETL/Projet 2/dbt_project/target/manifest.json
+[0m12:20:40.259788 [debug] [MainThread]: Wrote artifact SemanticManifest to /Users/yohan/cours/M2 (Ynov)/ETL/Projet 2/dbt_project/target/semantic_manifest.json
+[0m12:20:40.269596 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '0874babe-8ebb-48b0-b94e-69d9209d7f54', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x107c850d0>]}
+[0m12:20:40.269817 [info ] [MainThread]: Found 8 models, 2 data tests, 485 macros
+[0m12:20:40.269984 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '0874babe-8ebb-48b0-b94e-69d9209d7f54', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x107962750>]}
+[0m12:20:40.270951 [info ] [MainThread]: 
+[0m12:20:40.271139 [info ] [MainThread]: Concurrency: 4 threads (target='dev')
+[0m12:20:40.271270 [info ] [MainThread]: 
+[0m12:20:40.271492 [debug] [MainThread]: Acquiring new duckdb connection 'master'
+[0m12:20:40.273937 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_prisoner_dilemma'
+[0m12:20:40.274178 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_prisoner_dilemma'
+[0m12:20:40.280354 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_prisoner_dilemma'
+[0m12:20:40.327633 [debug] [ThreadPool]: Using duckdb connection "list_prisoner_dilemma"
+[0m12:20:40.327849 [debug] [ThreadPool]: Using duckdb connection "list_prisoner_dilemma"
+[0m12:20:40.328012 [debug] [ThreadPool]: Using duckdb connection "list_prisoner_dilemma"
+[0m12:20:40.328193 [debug] [ThreadPool]: On list_prisoner_dilemma: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "prisoner_dilemma", "target_name": "dev", "connection_name": "list_prisoner_dilemma"} */
+
+    
+    select schema_name
+    from system.information_schema.schemata
+    
+    where lower(catalog_name) = '"prisoner_dilemma"'
+    
+  
+  
+[0m12:20:40.328392 [debug] [ThreadPool]: On list_prisoner_dilemma: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "prisoner_dilemma", "target_name": "dev", "connection_name": "list_prisoner_dilemma"} */
+
+    
+    select schema_name
+    from system.information_schema.schemata
+    
+    where lower(catalog_name) = '"prisoner_dilemma"'
+    
+  
+  
+[0m12:20:40.328578 [debug] [ThreadPool]: On list_prisoner_dilemma: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "prisoner_dilemma", "target_name": "dev", "connection_name": "list_prisoner_dilemma"} */
+
+    
+    select schema_name
+    from system.information_schema.schemata
+    
+    where lower(catalog_name) = '"prisoner_dilemma"'
+    
+  
+  
+[0m12:20:40.328732 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m12:20:40.328873 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m12:20:40.328993 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m12:20:40.338702 [debug] [ThreadPool]: SQL status: OK in 0.010 seconds
+[0m12:20:40.338934 [debug] [ThreadPool]: SQL status: OK in 0.010 seconds
+[0m12:20:40.339086 [debug] [ThreadPool]: SQL status: OK in 0.010 seconds
+[0m12:20:40.339835 [debug] [ThreadPool]: On list_prisoner_dilemma: Close
+[0m12:20:40.340395 [debug] [ThreadPool]: On list_prisoner_dilemma: Close
+[0m12:20:40.340936 [debug] [ThreadPool]: On list_prisoner_dilemma: Close
+[0m12:20:40.341381 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_prisoner_dilemma, now create_prisoner_dilemma_main_bronze)
+[0m12:20:40.341546 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_prisoner_dilemma, now create_prisoner_dilemma_main_silver)
+[0m12:20:40.341698 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_prisoner_dilemma, now create_prisoner_dilemma_main_gold)
+[0m12:20:40.341906 [debug] [ThreadPool]: Creating schema "database: "prisoner_dilemma"
+schema: "main_bronze"
+"
+[0m12:20:40.342090 [debug] [ThreadPool]: Creating schema "database: "prisoner_dilemma"
+schema: "main_silver"
+"
+[0m12:20:40.342265 [debug] [ThreadPool]: Creating schema "database: "prisoner_dilemma"
+schema: "main_gold"
+"
+[0m12:20:40.345683 [debug] [ThreadPool]: Using duckdb connection "create_prisoner_dilemma_main_bronze"
+[0m12:20:40.346766 [debug] [ThreadPool]: Using duckdb connection "create_prisoner_dilemma_main_silver"
+[0m12:20:40.347855 [debug] [ThreadPool]: Using duckdb connection "create_prisoner_dilemma_main_gold"
+[0m12:20:40.348059 [debug] [ThreadPool]: On create_prisoner_dilemma_main_bronze: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "prisoner_dilemma", "target_name": "dev", "connection_name": "create_prisoner_dilemma_main_bronze"} */
+
+    
+        select type from duckdb_databases()
+        where lower(database_name)='prisoner_dilemma'
+        and type='sqlite'
+    
+  
+[0m12:20:40.348252 [debug] [ThreadPool]: On create_prisoner_dilemma_main_silver: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "prisoner_dilemma", "target_name": "dev", "connection_name": "create_prisoner_dilemma_main_silver"} */
+
+    
+        select type from duckdb_databases()
+        where lower(database_name)='prisoner_dilemma'
+        and type='sqlite'
+    
+  
+[0m12:20:40.348426 [debug] [ThreadPool]: On create_prisoner_dilemma_main_gold: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "prisoner_dilemma", "target_name": "dev", "connection_name": "create_prisoner_dilemma_main_gold"} */
+
+    
+        select type from duckdb_databases()
+        where lower(database_name)='prisoner_dilemma'
+        and type='sqlite'
+    
+  
+[0m12:20:40.348578 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m12:20:40.348707 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m12:20:40.348852 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m12:20:40.349641 [debug] [ThreadPool]: SQL status: OK in 0.001 seconds
+[0m12:20:40.349840 [debug] [ThreadPool]: SQL status: OK in 0.001 seconds
+[0m12:20:40.350000 [debug] [ThreadPool]: SQL status: OK in 0.001 seconds
+[0m12:20:40.350760 [debug] [ThreadPool]: Using duckdb connection "create_prisoner_dilemma_main_silver"
+[0m12:20:40.351445 [debug] [ThreadPool]: Using duckdb connection "create_prisoner_dilemma_main_bronze"
+[0m12:20:40.352027 [debug] [ThreadPool]: Using duckdb connection "create_prisoner_dilemma_main_gold"
+[0m12:20:40.352163 [debug] [ThreadPool]: On create_prisoner_dilemma_main_silver: BEGIN
+[0m12:20:40.352304 [debug] [ThreadPool]: On create_prisoner_dilemma_main_bronze: BEGIN
+[0m12:20:40.352441 [debug] [ThreadPool]: On create_prisoner_dilemma_main_gold: BEGIN
+[0m12:20:40.352794 [debug] [ThreadPool]: SQL status: OK in 0.000 seconds
+[0m12:20:40.352975 [debug] [ThreadPool]: SQL status: OK in 0.000 seconds
+[0m12:20:40.353138 [debug] [ThreadPool]: Using duckdb connection "create_prisoner_dilemma_main_bronze"
+[0m12:20:40.353248 [debug] [ThreadPool]: SQL status: OK in 0.000 seconds
+[0m12:20:40.353375 [debug] [ThreadPool]: Using duckdb connection "create_prisoner_dilemma_main_silver"
+[0m12:20:40.353510 [debug] [ThreadPool]: On create_prisoner_dilemma_main_bronze: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "prisoner_dilemma", "target_name": "dev", "connection_name": "create_prisoner_dilemma_main_bronze"} */
+
+    
+    
+        create schema if not exists "prisoner_dilemma"."main_bronze"
+    
+[0m12:20:40.353647 [debug] [ThreadPool]: Using duckdb connection "create_prisoner_dilemma_main_gold"
+[0m12:20:40.353783 [debug] [ThreadPool]: On create_prisoner_dilemma_main_silver: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "prisoner_dilemma", "target_name": "dev", "connection_name": "create_prisoner_dilemma_main_silver"} */
+
+    
+    
+        create schema if not exists "prisoner_dilemma"."main_silver"
+    
+[0m12:20:40.353968 [debug] [ThreadPool]: On create_prisoner_dilemma_main_gold: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "prisoner_dilemma", "target_name": "dev", "connection_name": "create_prisoner_dilemma_main_gold"} */
+
+    
+    
+        create schema if not exists "prisoner_dilemma"."main_gold"
+    
+[0m12:20:40.354200 [debug] [ThreadPool]: SQL status: OK in 0.000 seconds
+[0m12:20:40.354728 [debug] [ThreadPool]: On create_prisoner_dilemma_main_bronze: COMMIT
+[0m12:20:40.354849 [debug] [ThreadPool]: SQL status: OK in 0.001 seconds
+[0m12:20:40.354954 [debug] [ThreadPool]: SQL status: OK in 0.001 seconds
+[0m12:20:40.355097 [debug] [ThreadPool]: Using duckdb connection "create_prisoner_dilemma_main_bronze"
+[0m12:20:40.355528 [debug] [ThreadPool]: On create_prisoner_dilemma_main_silver: COMMIT
+[0m12:20:40.355965 [debug] [ThreadPool]: On create_prisoner_dilemma_main_gold: COMMIT
+[0m12:20:40.356140 [debug] [ThreadPool]: On create_prisoner_dilemma_main_bronze: COMMIT
+[0m12:20:40.356307 [debug] [ThreadPool]: Using duckdb connection "create_prisoner_dilemma_main_silver"
+[0m12:20:40.356455 [debug] [ThreadPool]: Using duckdb connection "create_prisoner_dilemma_main_gold"
+[0m12:20:40.356627 [debug] [ThreadPool]: On create_prisoner_dilemma_main_silver: COMMIT
+[0m12:20:40.356771 [debug] [ThreadPool]: On create_prisoner_dilemma_main_gold: COMMIT
+[0m12:20:40.356935 [debug] [ThreadPool]: SQL status: OK in 0.000 seconds
+[0m12:20:40.357213 [debug] [ThreadPool]: On create_prisoner_dilemma_main_bronze: Close
+[0m12:20:40.357377 [debug] [ThreadPool]: SQL status: OK in 0.000 seconds
+[0m12:20:40.357508 [debug] [ThreadPool]: SQL status: OK in 0.000 seconds
+[0m12:20:40.357797 [debug] [ThreadPool]: On create_prisoner_dilemma_main_silver: Close
+[0m12:20:40.357941 [debug] [ThreadPool]: On create_prisoner_dilemma_main_gold: Close
+[0m12:20:40.358798 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly create_prisoner_dilemma_main_bronze, now list_prisoner_dilemma_main_bronze)
+[0m12:20:40.359012 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly create_prisoner_dilemma_main_silver, now list_prisoner_dilemma_main_silver)
+[0m12:20:40.359229 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly create_prisoner_dilemma_main_gold, now list_prisoner_dilemma_main_gold)
+[0m12:20:40.362116 [debug] [ThreadPool]: Using duckdb connection "list_prisoner_dilemma_main_bronze"
+[0m12:20:40.363154 [debug] [ThreadPool]: Using duckdb connection "list_prisoner_dilemma_main_silver"
+[0m12:20:40.364112 [debug] [ThreadPool]: Using duckdb connection "list_prisoner_dilemma_main_gold"
+[0m12:20:40.364275 [debug] [ThreadPool]: On list_prisoner_dilemma_main_bronze: BEGIN
+[0m12:20:40.364447 [debug] [ThreadPool]: On list_prisoner_dilemma_main_silver: BEGIN
+[0m12:20:40.364581 [debug] [ThreadPool]: On list_prisoner_dilemma_main_gold: BEGIN
+[0m12:20:40.364712 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m12:20:40.364836 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m12:20:40.364956 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m12:20:40.365266 [debug] [ThreadPool]: SQL status: OK in 0.001 seconds
+[0m12:20:40.365434 [debug] [ThreadPool]: SQL status: OK in 0.001 seconds
+[0m12:20:40.365567 [debug] [ThreadPool]: Using duckdb connection "list_prisoner_dilemma_main_bronze"
+[0m12:20:40.365683 [debug] [ThreadPool]: SQL status: OK in 0.001 seconds
+[0m12:20:40.365807 [debug] [ThreadPool]: Using duckdb connection "list_prisoner_dilemma_main_silver"
+[0m12:20:40.365952 [debug] [ThreadPool]: On list_prisoner_dilemma_main_bronze: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "prisoner_dilemma", "target_name": "dev", "connection_name": "list_prisoner_dilemma_main_bronze"} */
+select
+      'prisoner_dilemma' as database,
+      table_name as name,
+      table_schema as schema,
+      CASE table_type
+        WHEN 'BASE TABLE' THEN 'table'
+        WHEN 'VIEW' THEN 'view'
+        WHEN 'LOCAL TEMPORARY' THEN 'table'
+        END as type
+    from system.information_schema.tables
+    where lower(table_schema) = 'main_bronze'
+    and lower(table_catalog) = 'prisoner_dilemma'
+  
+[0m12:20:40.366095 [debug] [ThreadPool]: Using duckdb connection "list_prisoner_dilemma_main_gold"
+[0m12:20:40.366238 [debug] [ThreadPool]: On list_prisoner_dilemma_main_silver: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "prisoner_dilemma", "target_name": "dev", "connection_name": "list_prisoner_dilemma_main_silver"} */
+select
+      'prisoner_dilemma' as database,
+      table_name as name,
+      table_schema as schema,
+      CASE table_type
+        WHEN 'BASE TABLE' THEN 'table'
+        WHEN 'VIEW' THEN 'view'
+        WHEN 'LOCAL TEMPORARY' THEN 'table'
+        END as type
+    from system.information_schema.tables
+    where lower(table_schema) = 'main_silver'
+    and lower(table_catalog) = 'prisoner_dilemma'
+  
+[0m12:20:40.366466 [debug] [ThreadPool]: On list_prisoner_dilemma_main_gold: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "prisoner_dilemma", "target_name": "dev", "connection_name": "list_prisoner_dilemma_main_gold"} */
+select
+      'prisoner_dilemma' as database,
+      table_name as name,
+      table_schema as schema,
+      CASE table_type
+        WHEN 'BASE TABLE' THEN 'table'
+        WHEN 'VIEW' THEN 'view'
+        WHEN 'LOCAL TEMPORARY' THEN 'table'
+        END as type
+    from system.information_schema.tables
+    where lower(table_schema) = 'main_gold'
+    and lower(table_catalog) = 'prisoner_dilemma'
+  
+[0m12:20:40.368672 [debug] [ThreadPool]: SQL status: OK in 0.002 seconds
+[0m12:20:40.368988 [debug] [ThreadPool]: SQL status: OK in 0.002 seconds
+[0m12:20:40.369648 [debug] [ThreadPool]: On list_prisoner_dilemma_main_silver: ROLLBACK
+[0m12:20:40.369833 [debug] [ThreadPool]: SQL status: OK in 0.003 seconds
+[0m12:20:40.370612 [debug] [ThreadPool]: On list_prisoner_dilemma_main_gold: ROLLBACK
+[0m12:20:40.371325 [debug] [ThreadPool]: On list_prisoner_dilemma_main_bronze: ROLLBACK
+[0m12:20:40.372435 [debug] [ThreadPool]: Failed to rollback 'list_prisoner_dilemma_main_gold'
+[0m12:20:40.372620 [debug] [ThreadPool]: On list_prisoner_dilemma_main_gold: Close
+[0m12:20:40.373164 [debug] [ThreadPool]: Failed to rollback 'list_prisoner_dilemma_main_silver'
+[0m12:20:40.373562 [debug] [ThreadPool]: Failed to rollback 'list_prisoner_dilemma_main_bronze'
+[0m12:20:40.373870 [debug] [ThreadPool]: On list_prisoner_dilemma_main_silver: Close
+[0m12:20:40.374068 [debug] [ThreadPool]: On list_prisoner_dilemma_main_bronze: Close
+[0m12:20:40.374776 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '0874babe-8ebb-48b0-b94e-69d9209d7f54', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x107a6d100>]}
+[0m12:20:40.375092 [debug] [MainThread]: Using duckdb connection "master"
+[0m12:20:40.375277 [debug] [MainThread]: On master: BEGIN
+[0m12:20:40.375411 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m12:20:40.375723 [debug] [MainThread]: SQL status: OK in 0.000 seconds
+[0m12:20:40.375878 [debug] [MainThread]: On master: COMMIT
+[0m12:20:40.376096 [debug] [MainThread]: Using duckdb connection "master"
+[0m12:20:40.376279 [debug] [MainThread]: On master: COMMIT
+[0m12:20:40.376513 [debug] [MainThread]: SQL status: OK in 0.000 seconds
+[0m12:20:40.376657 [debug] [MainThread]: On master: Close
+[0m12:20:40.378625 [debug] [Thread-1 (]: Began running node model.prisoner_dilemma.raw_turns
+[0m12:20:40.378978 [info ] [Thread-1 (]: 1 of 8 START sql view model main_bronze.raw_turns .............................. [RUN]
+[0m12:20:40.379574 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly list_prisoner_dilemma_main_bronze, now model.prisoner_dilemma.raw_turns)
+[0m12:20:40.380143 [debug] [Thread-1 (]: Began compiling node model.prisoner_dilemma.raw_turns
+[0m12:20:40.386111 [debug] [Thread-1 (]: Writing injected SQL for node "model.prisoner_dilemma.raw_turns"
+[0m12:20:40.386746 [debug] [Thread-1 (]: Began executing node model.prisoner_dilemma.raw_turns
+[0m12:20:40.401307 [debug] [Thread-1 (]: Writing runtime sql for node "model.prisoner_dilemma.raw_turns"
+[0m12:20:40.401997 [debug] [Thread-1 (]: Using duckdb connection "model.prisoner_dilemma.raw_turns"
+[0m12:20:40.402231 [debug] [Thread-1 (]: On model.prisoner_dilemma.raw_turns: BEGIN
+[0m12:20:40.402397 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m12:20:40.402824 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m12:20:40.402976 [debug] [Thread-1 (]: Using duckdb connection "model.prisoner_dilemma.raw_turns"
+[0m12:20:40.403192 [debug] [Thread-1 (]: On model.prisoner_dilemma.raw_turns: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "prisoner_dilemma", "target_name": "dev", "node_id": "model.prisoner_dilemma.raw_turns"} */
+
+  
+  create view "prisoner_dilemma"."main_bronze"."raw_turns__dbt_tmp" as (
+    -- models/bronze/raw_turns.sql
+-- Couche Bronze : lit directement les fichiers Parquet générés par simulate.py
+-- DuckDB supporte le glob sur les Parquet → un seul modèle couvre tous les runs
+
+
+
+SELECT
+    run_id,
+    match_id,
+    round,
+    strategy_a,
+    strategy_b,
+    move_a,
+    move_b,
+    score_a,
+    score_b,
+    cumulative_score_a,
+    cumulative_score_b,
+    justification_a,
+    justification_b
+FROM read_parquet(
+    '../data/bronze/runs/*/turns.parquet',
+    union_by_name = true
+)
+  );
+
+[0m12:20:40.404881 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m12:20:40.412828 [debug] [Thread-1 (]: Using duckdb connection "model.prisoner_dilemma.raw_turns"
+[0m12:20:40.413561 [debug] [Thread-1 (]: On model.prisoner_dilemma.raw_turns: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "prisoner_dilemma", "target_name": "dev", "node_id": "model.prisoner_dilemma.raw_turns"} */
+alter view "prisoner_dilemma"."main_bronze"."raw_turns__dbt_tmp" rename to "raw_turns"
+[0m12:20:40.414649 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m12:20:40.424784 [debug] [Thread-1 (]: On model.prisoner_dilemma.raw_turns: COMMIT
+[0m12:20:40.425094 [debug] [Thread-1 (]: Using duckdb connection "model.prisoner_dilemma.raw_turns"
+[0m12:20:40.425292 [debug] [Thread-1 (]: On model.prisoner_dilemma.raw_turns: COMMIT
+[0m12:20:40.425921 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m12:20:40.430084 [debug] [Thread-1 (]: Using duckdb connection "model.prisoner_dilemma.raw_turns"
+[0m12:20:40.430669 [debug] [Thread-1 (]: On model.prisoner_dilemma.raw_turns: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "prisoner_dilemma", "target_name": "dev", "node_id": "model.prisoner_dilemma.raw_turns"} */
+
+      drop view if exists "prisoner_dilemma"."main_bronze"."raw_turns__dbt_backup" cascade
+    
+[0m12:20:40.431070 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m12:20:40.432386 [debug] [Thread-1 (]: On model.prisoner_dilemma.raw_turns: Close
+[0m12:20:40.433708 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '0874babe-8ebb-48b0-b94e-69d9209d7f54', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x107c6f2c0>]}
+[0m12:20:40.434096 [info ] [Thread-1 (]: 1 of 8 OK created sql view model main_bronze.raw_turns ......................... [[32mOK[0m in 0.05s]
+[0m12:20:40.434388 [debug] [Thread-1 (]: Finished running node model.prisoner_dilemma.raw_turns
+[0m12:20:40.435054 [debug] [Thread-3 (]: Began running node model.prisoner_dilemma.stg_turns
+[0m12:20:40.435282 [info ] [Thread-3 (]: 2 of 8 START sql table model main_silver.stg_turns ............................. [RUN]
+[0m12:20:40.435496 [debug] [Thread-3 (]: Re-using an available connection from the pool (formerly list_prisoner_dilemma_main_gold, now model.prisoner_dilemma.stg_turns)
+[0m12:20:40.435658 [debug] [Thread-3 (]: Began compiling node model.prisoner_dilemma.stg_turns
+[0m12:20:40.437469 [debug] [Thread-3 (]: Writing injected SQL for node "model.prisoner_dilemma.stg_turns"
+[0m12:20:40.437963 [debug] [Thread-3 (]: Began executing node model.prisoner_dilemma.stg_turns
+[0m12:20:40.449408 [debug] [Thread-3 (]: Writing runtime sql for node "model.prisoner_dilemma.stg_turns"
+[0m12:20:40.450207 [debug] [Thread-3 (]: Using duckdb connection "model.prisoner_dilemma.stg_turns"
+[0m12:20:40.450439 [debug] [Thread-3 (]: On model.prisoner_dilemma.stg_turns: BEGIN
+[0m12:20:40.450617 [debug] [Thread-3 (]: Opening a new connection, currently in state closed
+[0m12:20:40.451040 [debug] [Thread-3 (]: SQL status: OK in 0.000 seconds
+[0m12:20:40.451208 [debug] [Thread-3 (]: Using duckdb connection "model.prisoner_dilemma.stg_turns"
+[0m12:20:40.451430 [debug] [Thread-3 (]: On model.prisoner_dilemma.stg_turns: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "prisoner_dilemma", "target_name": "dev", "node_id": "model.prisoner_dilemma.stg_turns"} */
+
+  
+    
+    
+
+    create  table
+      "prisoner_dilemma"."main_silver"."stg_turns__dbt_tmp"
+  
+    as (
+      -- models/silver/stg_turns.sql
+-- Couche Silver : nettoyage, typage strict, colonnes dérivées par tour
+
+
+
+WITH source AS (
+    SELECT * FROM "prisoner_dilemma"."main_bronze"."raw_turns"
+),
+
+cleaned AS (
+    SELECT
+        run_id,
+        match_id,
+        round,
+
+        -- Nettoyage des noms de stratégies
+        TRIM(LOWER(strategy_a))                     AS strategy_a,
+        TRIM(LOWER(strategy_b))                     AS strategy_b,
+
+        -- Normalisation des coups (C/D en majuscule)
+        UPPER(TRIM(move_a))                         AS move_a,
+        UPPER(TRIM(move_b))                         AS move_b,
+
+        score_a,
+        score_b,
+        cumulative_score_a,
+        cumulative_score_b,
+        justification_a,
+        justification_b
+
+    FROM source
+    WHERE
+        -- Filtrage des lignes invalides
+        move_a IN ('C', 'D')
+        AND move_b IN ('C', 'D')
+        AND round >= 1
+        AND score_a >= 0
+        AND score_b >= 0
+),
+
+enriched AS (
+    SELECT
+        *,
+
+        -- ── Indicateurs de coopération ──────────────────────────────────
+        (move_a = 'C')::INTEGER                     AS cooperated_a,
+        (move_b = 'C')::INTEGER                     AS cooperated_b,
+
+        -- Outcome du tour : CC / CD / DC / DD
+        move_a || move_b                            AS outcome,
+
+        -- Trahison mutuelle
+        (move_a = 'D' AND move_b = 'D')::INTEGER   AS mutual_defection,
+
+        -- Coopération mutuelle
+        (move_a = 'C' AND move_b = 'C')::INTEGER   AS mutual_cooperation,
+
+        -- Exploitation (A trahit, B coopère)
+        (move_a = 'D' AND move_b = 'C')::INTEGER   AS a_exploits_b,
+        (move_a = 'C' AND move_b = 'D')::INTEGER   AS b_exploits_a,
+
+        -- ── Fenêtres temporelles pour behavioral_drift ─────────────────
+        -- Tranche de 100 tours : 1-100, 101-200, etc.
+        CEIL(round / 100.0)::INTEGER                AS round_bucket_100,
+
+        -- ── Indicateur is_ollama ────────────────────────────────────────
+        (strategy_a LIKE 'ollama%')::INTEGER        AS is_ollama_a,
+        (strategy_b LIKE 'ollama%')::INTEGER        AS is_ollama_b
+
+    FROM cleaned
+)
+
+SELECT * FROM enriched
+    );
+  
+  
+[0m12:20:40.455413 [debug] [Thread-3 (]: SQL status: OK in 0.004 seconds
+[0m12:20:40.457356 [debug] [Thread-3 (]: Using duckdb connection "model.prisoner_dilemma.stg_turns"
+[0m12:20:40.457573 [debug] [Thread-3 (]: On model.prisoner_dilemma.stg_turns: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "prisoner_dilemma", "target_name": "dev", "node_id": "model.prisoner_dilemma.stg_turns"} */
+alter table "prisoner_dilemma"."main_silver"."stg_turns__dbt_tmp" rename to "stg_turns"
+[0m12:20:40.457915 [debug] [Thread-3 (]: SQL status: OK in 0.000 seconds
+[0m12:20:40.460357 [debug] [Thread-3 (]: On model.prisoner_dilemma.stg_turns: COMMIT
+[0m12:20:40.460535 [debug] [Thread-3 (]: Using duckdb connection "model.prisoner_dilemma.stg_turns"
+[0m12:20:40.460685 [debug] [Thread-3 (]: On model.prisoner_dilemma.stg_turns: COMMIT
+[0m12:20:40.461548 [debug] [Thread-3 (]: SQL status: OK in 0.001 seconds
+[0m12:20:40.462760 [debug] [Thread-3 (]: Using duckdb connection "model.prisoner_dilemma.stg_turns"
+[0m12:20:40.462935 [debug] [Thread-3 (]: On model.prisoner_dilemma.stg_turns: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "prisoner_dilemma", "target_name": "dev", "node_id": "model.prisoner_dilemma.stg_turns"} */
+
+      drop table if exists "prisoner_dilemma"."main_silver"."stg_turns__dbt_backup" cascade
+    
+[0m12:20:40.463209 [debug] [Thread-3 (]: SQL status: OK in 0.000 seconds
+[0m12:20:40.463861 [debug] [Thread-3 (]: On model.prisoner_dilemma.stg_turns: Close
+[0m12:20:40.464163 [debug] [Thread-3 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '0874babe-8ebb-48b0-b94e-69d9209d7f54', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10805b170>]}
+[0m12:20:40.464491 [info ] [Thread-3 (]: 2 of 8 OK created sql table model main_silver.stg_turns ........................ [[32mOK[0m in 0.03s]
+[0m12:20:40.464747 [debug] [Thread-3 (]: Finished running node model.prisoner_dilemma.stg_turns
+[0m12:20:40.465115 [debug] [Thread-2 (]: Began running node model.prisoner_dilemma.int_behavior
+[0m12:20:40.465311 [debug] [Thread-1 (]: Began running node model.prisoner_dilemma.stg_matches
+[0m12:20:40.465590 [info ] [Thread-2 (]: 3 of 8 START sql table model main_silver.int_behavior .......................... [RUN]
+[0m12:20:40.465870 [info ] [Thread-1 (]: 4 of 8 START sql table model main_silver.stg_matches ........................... [RUN]
+[0m12:20:40.466147 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly list_prisoner_dilemma_main_silver, now model.prisoner_dilemma.int_behavior)
+[0m12:20:40.466349 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.prisoner_dilemma.raw_turns, now model.prisoner_dilemma.stg_matches)
+[0m12:20:40.466543 [debug] [Thread-2 (]: Began compiling node model.prisoner_dilemma.int_behavior
+[0m12:20:40.466708 [debug] [Thread-1 (]: Began compiling node model.prisoner_dilemma.stg_matches
+[0m12:20:40.469741 [debug] [Thread-2 (]: Writing injected SQL for node "model.prisoner_dilemma.int_behavior"
+[0m12:20:40.507582 [debug] [Thread-1 (]: Writing injected SQL for node "model.prisoner_dilemma.stg_matches"
+[0m12:20:40.508083 [debug] [Thread-2 (]: Began executing node model.prisoner_dilemma.int_behavior
+[0m12:20:40.508264 [debug] [Thread-1 (]: Began executing node model.prisoner_dilemma.stg_matches
+[0m12:20:40.509869 [debug] [Thread-2 (]: Writing runtime sql for node "model.prisoner_dilemma.int_behavior"
+[0m12:20:40.511176 [debug] [Thread-1 (]: Writing runtime sql for node "model.prisoner_dilemma.stg_matches"
+[0m12:20:40.511562 [debug] [Thread-2 (]: Using duckdb connection "model.prisoner_dilemma.int_behavior"
+[0m12:20:40.511757 [debug] [Thread-1 (]: Using duckdb connection "model.prisoner_dilemma.stg_matches"
+[0m12:20:40.511910 [debug] [Thread-2 (]: On model.prisoner_dilemma.int_behavior: BEGIN
+[0m12:20:40.512065 [debug] [Thread-1 (]: On model.prisoner_dilemma.stg_matches: BEGIN
+[0m12:20:40.512206 [debug] [Thread-2 (]: Opening a new connection, currently in state closed
+[0m12:20:40.512345 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m12:20:40.512722 [debug] [Thread-2 (]: SQL status: OK in 0.000 seconds
+[0m12:20:40.512898 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m12:20:40.513038 [debug] [Thread-2 (]: Using duckdb connection "model.prisoner_dilemma.int_behavior"
+[0m12:20:40.513190 [debug] [Thread-1 (]: Using duckdb connection "model.prisoner_dilemma.stg_matches"
+[0m12:20:40.513431 [debug] [Thread-2 (]: On model.prisoner_dilemma.int_behavior: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "prisoner_dilemma", "target_name": "dev", "node_id": "model.prisoner_dilemma.int_behavior"} */
+
+  
+    
+    
+
+    create  table
+      "prisoner_dilemma"."main_silver"."int_behavior__dbt_tmp"
+  
+    as (
+      -- models/silver/int_behavior.sql
+-- Indicateurs comportementaux enrichis : forgiveness, revenge, memory window
+
+
+
+WITH turns AS (
+    SELECT * FROM "prisoner_dilemma"."main_silver"."stg_turns"
+),
+
+-- ── Détection du pardon (forgiveness) ─────────────────────────────────────
+-- Un "pardon" se produit quand :
+--   tour t-1 : l'adversaire a trahi (move_b = 'D')
+--   tour t   : moi je coopère quand même (move_a = 'C')
+
+forgiveness_events AS (
+    SELECT
+        t.run_id,
+        t.match_id,
+        t.round,
+        t.strategy_a,
+        t.strategy_b,
+        t.move_a,
+        t.move_b,
+        t.cooperated_a,
+        t.cooperated_b,
+        t.outcome,
+        t.mutual_cooperation,
+        t.mutual_defection,
+        t.a_exploits_b,
+        t.b_exploits_a,
+        t.round_bucket_100,
+        t.is_ollama_a,
+        t.is_ollama_b,
+        t.score_a,
+        t.score_b,
+        t.cumulative_score_a,
+        t.cumulative_score_b,
+        t.justification_a,
+        t.justification_b,
+
+        -- Coup précédent de l'adversaire
+        LAG(t.move_b, 1) OVER (
+            PARTITION BY t.match_id ORDER BY t.round
+        ) AS prev_move_b,
+
+        LAG(t.move_a, 1) OVER (
+            PARTITION BY t.match_id ORDER BY t.round
+        ) AS prev_move_a,
+
+        -- Pardon de A envers B : B avait trahi, A coopère
+        CASE
+            WHEN LAG(t.move_b, 1) OVER (PARTITION BY t.match_id ORDER BY t.round) = 'D'
+                AND t.move_a = 'C'
+            THEN 1 ELSE 0
+        END AS a_forgives,
+
+        -- Pardon de B envers A
+        CASE
+            WHEN LAG(t.move_a, 1) OVER (PARTITION BY t.match_id ORDER BY t.round) = 'D'
+                AND t.move_b = 'C'
+            THEN 1 ELSE 0
+        END AS b_forgives,
+
+        -- Représailles de A : A avait coopéré, B a trahi, A trahit maintenant
+        CASE
+            WHEN LAG(t.move_b, 1) OVER (PARTITION BY t.match_id ORDER BY t.round) = 'D'
+                AND t.move_a = 'D'
+            THEN 1 ELSE 0
+        END AS a_retaliates,
+
+        -- Représailles de B
+        CASE
+            WHEN LAG(t.move_a, 1) OVER (PARTITION BY t.match_id ORDER BY t.round) = 'D'
+                AND t.move_b = 'D'
+            THEN 1 ELSE 0
+        END AS b_retaliates,
+
+        -- Taux de coopération glissant sur les 50 derniers tours (côté A)
+        AVG(t.cooperated_a::FLOAT) OVER (
+            PARTITION BY t.match_id
+            ORDER BY t.round
+            ROWS BETWEEN 49 PRECEDING AND CURRENT ROW
+        ) AS rolling_coop_rate_a,
+
+        -- Taux de coopération glissant côté B
+        AVG(t.cooperated_b::FLOAT) OVER (
+            PARTITION BY t.match_id
+            ORDER BY t.round
+            ROWS BETWEEN 49 PRECEDING AND CURRENT ROW
+        ) AS rolling_coop_rate_b
+
+    FROM turns t
+)
+
+SELECT * FROM forgiveness_events
+    );
+  
+  
+[0m12:20:40.513741 [debug] [Thread-1 (]: On model.prisoner_dilemma.stg_matches: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "prisoner_dilemma", "target_name": "dev", "node_id": "model.prisoner_dilemma.stg_matches"} */
+
+  
+    
+    
+
+    create  table
+      "prisoner_dilemma"."main_silver"."stg_matches__dbt_tmp"
+  
+    as (
+      -- models/silver/stg_matches.sql
+-- Agrégats par match (une ligne = une confrontation complète entre deux stratégies)
+
+
+
+WITH turns AS (
+    SELECT * FROM "prisoner_dilemma"."main_silver"."stg_turns"
+),
+
+match_stats AS (
+    SELECT
+        run_id,
+        match_id,
+        strategy_a,
+        strategy_b,
+
+        COUNT(*)                                        AS n_rounds,
+
+        -- ── Scores finaux ──────────────────────────────────────────────
+        MAX(cumulative_score_a)                         AS total_score_a,
+        MAX(cumulative_score_b)                         AS total_score_b,
+        AVG(score_a)                                    AS avg_score_a,
+        AVG(score_b)                                    AS avg_score_b,
+
+        -- ── Taux de coopération ────────────────────────────────────────
+        AVG(cooperated_a)                               AS coop_rate_a,
+        AVG(cooperated_b)                               AS coop_rate_b,
+
+        -- ── Outcomes ──────────────────────────────────────────────────
+        SUM(mutual_cooperation)                         AS n_mutual_coop,
+        SUM(mutual_defection)                           AS n_mutual_defect,
+        SUM(a_exploits_b)                               AS n_a_exploits,
+        SUM(b_exploits_a)                               AS n_b_exploits,
+
+        -- ── Ratio exploitation ────────────────────────────────────────
+        SUM(a_exploits_b) * 1.0 / COUNT(*)             AS exploit_rate_a,
+        SUM(b_exploits_a) * 1.0 / COUNT(*)             AS exploit_rate_b
+
+    FROM turns
+    GROUP BY run_id, match_id, strategy_a, strategy_b
+),
+
+with_winner AS (
+    SELECT
+        *,
+        CASE
+            WHEN total_score_a > total_score_b THEN strategy_a
+            WHEN total_score_b > total_score_a THEN strategy_b
+            ELSE 'draw'
+        END AS winner,
+        ABS(total_score_a - total_score_b) AS score_gap
+
+    FROM match_stats
+)
+
+SELECT * FROM with_winner
+    );
+  
+  
+[0m12:20:40.519127 [debug] [Thread-1 (]: SQL status: OK in 0.005 seconds
+[0m12:20:40.520852 [debug] [Thread-1 (]: Using duckdb connection "model.prisoner_dilemma.stg_matches"
+[0m12:20:40.521042 [debug] [Thread-1 (]: On model.prisoner_dilemma.stg_matches: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "prisoner_dilemma", "target_name": "dev", "node_id": "model.prisoner_dilemma.stg_matches"} */
+alter table "prisoner_dilemma"."main_silver"."stg_matches__dbt_tmp" rename to "stg_matches"
+[0m12:20:40.521430 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m12:20:40.521602 [debug] [Thread-2 (]: SQL status: OK in 0.008 seconds
+[0m12:20:40.522402 [debug] [Thread-1 (]: On model.prisoner_dilemma.stg_matches: COMMIT
+[0m12:20:40.523799 [debug] [Thread-2 (]: Using duckdb connection "model.prisoner_dilemma.int_behavior"
+[0m12:20:40.523974 [debug] [Thread-1 (]: Using duckdb connection "model.prisoner_dilemma.stg_matches"
+[0m12:20:40.524146 [debug] [Thread-2 (]: On model.prisoner_dilemma.int_behavior: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "prisoner_dilemma", "target_name": "dev", "node_id": "model.prisoner_dilemma.int_behavior"} */
+alter table "prisoner_dilemma"."main_silver"."int_behavior__dbt_tmp" rename to "int_behavior"
+[0m12:20:40.524309 [debug] [Thread-1 (]: On model.prisoner_dilemma.stg_matches: COMMIT
+[0m12:20:40.524603 [debug] [Thread-2 (]: SQL status: OK in 0.000 seconds
+[0m12:20:40.525335 [debug] [Thread-2 (]: On model.prisoner_dilemma.int_behavior: COMMIT
+[0m12:20:40.525522 [debug] [Thread-2 (]: Using duckdb connection "model.prisoner_dilemma.int_behavior"
+[0m12:20:40.525681 [debug] [Thread-2 (]: On model.prisoner_dilemma.int_behavior: COMMIT
+[0m12:20:40.526747 [debug] [Thread-1 (]: SQL status: OK in 0.002 seconds
+[0m12:20:40.527882 [debug] [Thread-1 (]: Using duckdb connection "model.prisoner_dilemma.stg_matches"
+[0m12:20:40.528051 [debug] [Thread-2 (]: SQL status: OK in 0.002 seconds
+[0m12:20:40.528211 [debug] [Thread-1 (]: On model.prisoner_dilemma.stg_matches: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "prisoner_dilemma", "target_name": "dev", "node_id": "model.prisoner_dilemma.stg_matches"} */
+
+      drop table if exists "prisoner_dilemma"."main_silver"."stg_matches__dbt_backup" cascade
+    
+[0m12:20:40.529311 [debug] [Thread-2 (]: Using duckdb connection "model.prisoner_dilemma.int_behavior"
+[0m12:20:40.529533 [debug] [Thread-2 (]: On model.prisoner_dilemma.int_behavior: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "prisoner_dilemma", "target_name": "dev", "node_id": "model.prisoner_dilemma.int_behavior"} */
+
+      drop table if exists "prisoner_dilemma"."main_silver"."int_behavior__dbt_backup" cascade
+    
+[0m12:20:40.529700 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m12:20:40.530340 [debug] [Thread-1 (]: On model.prisoner_dilemma.stg_matches: Close
+[0m12:20:40.530512 [debug] [Thread-2 (]: SQL status: OK in 0.001 seconds
+[0m12:20:40.530785 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '0874babe-8ebb-48b0-b94e-69d9209d7f54', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x107ca9dc0>]}
+[0m12:20:40.531369 [debug] [Thread-2 (]: On model.prisoner_dilemma.int_behavior: Close
+[0m12:20:40.531697 [info ] [Thread-1 (]: 4 of 8 OK created sql table model main_silver.stg_matches ...................... [[32mOK[0m in 0.06s]
+[0m12:20:40.532066 [debug] [Thread-1 (]: Finished running node model.prisoner_dilemma.stg_matches
+[0m12:20:40.532222 [debug] [Thread-2 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '0874babe-8ebb-48b0-b94e-69d9209d7f54', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x107caa150>]}
+[0m12:20:40.532515 [debug] [Thread-3 (]: Began running node model.prisoner_dilemma.matchup_matrix
+[0m12:20:40.532664 [debug] [Thread-4 (]: Began running node model.prisoner_dilemma.tournament_summary
+[0m12:20:40.532957 [info ] [Thread-2 (]: 3 of 8 OK created sql table model main_silver.int_behavior ..................... [[32mOK[0m in 0.07s]
+[0m12:20:40.533173 [info ] [Thread-3 (]: 5 of 8 START sql table model main_gold.matchup_matrix .......................... [RUN]
+[0m12:20:40.533699 [debug] [Thread-2 (]: Finished running node model.prisoner_dilemma.int_behavior
+[0m12:20:40.533446 [info ] [Thread-4 (]: 6 of 8 START sql table model main_gold.tournament_summary ...................... [RUN]
+[0m12:20:40.533979 [debug] [Thread-3 (]: Re-using an available connection from the pool (formerly model.prisoner_dilemma.stg_turns, now model.prisoner_dilemma.matchup_matrix)
+[0m12:20:40.534259 [debug] [Thread-1 (]: Began running node model.prisoner_dilemma.behavioral_drift
+[0m12:20:40.534413 [debug] [Thread-2 (]: Began running node model.prisoner_dilemma.forgiveness_index
+[0m12:20:40.534626 [debug] [Thread-4 (]: Acquiring new duckdb connection 'model.prisoner_dilemma.tournament_summary'
+[0m12:20:40.534793 [debug] [Thread-3 (]: Began compiling node model.prisoner_dilemma.matchup_matrix
+[0m12:20:40.535049 [info ] [Thread-1 (]: 7 of 8 START sql table model main_gold.behavioral_drift ........................ [RUN]
+[0m12:20:40.535281 [info ] [Thread-2 (]: 8 of 8 START sql table model main_gold.forgiveness_index ....................... [RUN]
+[0m12:20:40.535459 [debug] [Thread-4 (]: Began compiling node model.prisoner_dilemma.tournament_summary
+[0m12:20:40.537334 [debug] [Thread-3 (]: Writing injected SQL for node "model.prisoner_dilemma.matchup_matrix"
+[0m12:20:40.537549 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.prisoner_dilemma.stg_matches, now model.prisoner_dilemma.behavioral_drift)
+[0m12:20:40.537749 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly model.prisoner_dilemma.int_behavior, now model.prisoner_dilemma.forgiveness_index)
+[0m12:20:40.539342 [debug] [Thread-4 (]: Writing injected SQL for node "model.prisoner_dilemma.tournament_summary"
+[0m12:20:40.539576 [debug] [Thread-1 (]: Began compiling node model.prisoner_dilemma.behavioral_drift
+[0m12:20:40.539749 [debug] [Thread-2 (]: Began compiling node model.prisoner_dilemma.forgiveness_index
+[0m12:20:40.541381 [debug] [Thread-1 (]: Writing injected SQL for node "model.prisoner_dilemma.behavioral_drift"
+[0m12:20:40.543960 [debug] [Thread-2 (]: Writing injected SQL for node "model.prisoner_dilemma.forgiveness_index"
+[0m12:20:40.544121 [debug] [Thread-3 (]: Began executing node model.prisoner_dilemma.matchup_matrix
+[0m12:20:40.544278 [debug] [Thread-4 (]: Began executing node model.prisoner_dilemma.tournament_summary
+[0m12:20:40.545816 [debug] [Thread-3 (]: Writing runtime sql for node "model.prisoner_dilemma.matchup_matrix"
+[0m12:20:40.546031 [debug] [Thread-1 (]: Began executing node model.prisoner_dilemma.behavioral_drift
+[0m12:20:40.547383 [debug] [Thread-4 (]: Writing runtime sql for node "model.prisoner_dilemma.tournament_summary"
+[0m12:20:40.547542 [debug] [Thread-2 (]: Began executing node model.prisoner_dilemma.forgiveness_index
+[0m12:20:40.548997 [debug] [Thread-1 (]: Writing runtime sql for node "model.prisoner_dilemma.behavioral_drift"
+[0m12:20:40.550442 [debug] [Thread-2 (]: Writing runtime sql for node "model.prisoner_dilemma.forgiveness_index"
+[0m12:20:40.550697 [debug] [Thread-3 (]: Using duckdb connection "model.prisoner_dilemma.matchup_matrix"
+[0m12:20:40.550941 [debug] [Thread-4 (]: Using duckdb connection "model.prisoner_dilemma.tournament_summary"
+[0m12:20:40.551184 [debug] [Thread-3 (]: On model.prisoner_dilemma.matchup_matrix: BEGIN
+[0m12:20:40.551365 [debug] [Thread-1 (]: Using duckdb connection "model.prisoner_dilemma.behavioral_drift"
+[0m12:20:40.551558 [debug] [Thread-4 (]: On model.prisoner_dilemma.tournament_summary: BEGIN
+[0m12:20:40.551728 [debug] [Thread-3 (]: Opening a new connection, currently in state closed
+[0m12:20:40.551906 [debug] [Thread-2 (]: Using duckdb connection "model.prisoner_dilemma.forgiveness_index"
+[0m12:20:40.552089 [debug] [Thread-1 (]: On model.prisoner_dilemma.behavioral_drift: BEGIN
+[0m12:20:40.552250 [debug] [Thread-4 (]: Opening a new connection, currently in state init
+[0m12:20:40.552604 [debug] [Thread-2 (]: On model.prisoner_dilemma.forgiveness_index: BEGIN
+[0m12:20:40.552763 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m12:20:40.552912 [debug] [Thread-3 (]: SQL status: OK in 0.001 seconds
+[0m12:20:40.553140 [debug] [Thread-2 (]: Opening a new connection, currently in state closed
+[0m12:20:40.553312 [debug] [Thread-4 (]: SQL status: OK in 0.001 seconds
+[0m12:20:40.553521 [debug] [Thread-3 (]: Using duckdb connection "model.prisoner_dilemma.matchup_matrix"
+[0m12:20:40.553669 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m12:20:40.553847 [debug] [Thread-4 (]: Using duckdb connection "model.prisoner_dilemma.tournament_summary"
+[0m12:20:40.554086 [debug] [Thread-3 (]: On model.prisoner_dilemma.matchup_matrix: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "prisoner_dilemma", "target_name": "dev", "node_id": "model.prisoner_dilemma.matchup_matrix"} */
+
+  
+    
+    
+
+    create  table
+      "prisoner_dilemma"."main_gold"."matchup_matrix__dbt_tmp"
+  
+    as (
+      -- models/gold/matchup_matrix.sql
+-- Matrice de confrontation croisée : score moyen des deux côtés
+-- pour chaque paire (strategy_a, strategy_b).
+-- Utilisée pour la heatmap dans Streamlit.
+
+
+
+WITH matches AS (
+    SELECT * FROM "prisoner_dilemma"."main_silver"."stg_matches"
+),
+
+-- Normalise les paires pour éviter les doublons (A vs B = B vs A)
+canonical AS (
+    SELECT
+        run_id,
+        match_id,
+        LEAST(strategy_a, strategy_b)       AS strat_1,
+        GREATEST(strategy_a, strategy_b)    AS strat_2,
+
+        -- Score de strat_1
+        CASE
+            WHEN strategy_a <= strategy_b THEN total_score_a
+            ELSE total_score_b
+        END AS score_strat_1,
+
+        -- Score de strat_2
+        CASE
+            WHEN strategy_a <= strategy_b THEN total_score_b
+            ELSE total_score_a
+        END AS score_strat_2,
+
+        -- Taux de coopération de strat_1
+        CASE
+            WHEN strategy_a <= strategy_b THEN coop_rate_a
+            ELSE coop_rate_b
+        END AS coop_rate_strat_1,
+
+        -- Taux de coopération de strat_2
+        CASE
+            WHEN strategy_a <= strategy_b THEN coop_rate_b
+            ELSE coop_rate_a
+        END AS coop_rate_strat_2,
+
+        winner,
+        n_rounds
+    FROM matches
+),
+
+aggregated AS (
+    SELECT
+        run_id,
+        strat_1,
+        strat_2,
+        AVG(score_strat_1)          AS avg_score_strat_1,
+        AVG(score_strat_2)          AS avg_score_strat_2,
+        AVG(coop_rate_strat_1)      AS avg_coop_rate_strat_1,
+        AVG(coop_rate_strat_2)      AS avg_coop_rate_strat_2,
+        AVG(score_strat_1 - score_strat_2) AS avg_score_diff,
+
+        -- Qui gagne généralement cette confrontation ?
+        SUM(CASE WHEN winner = strat_1 THEN 1 ELSE 0 END) AS wins_strat_1,
+        SUM(CASE WHEN winner = strat_2 THEN 1 ELSE 0 END) AS wins_strat_2,
+        SUM(CASE WHEN winner = 'draw'  THEN 1 ELSE 0 END) AS draws,
+        COUNT(*)                                           AS n_matchups
+
+    FROM canonical
+    GROUP BY run_id, strat_1, strat_2
+)
+
+SELECT * FROM aggregated
+ORDER BY run_id, strat_1, strat_2
+    );
+  
+  
+[0m12:20:40.554305 [debug] [Thread-2 (]: SQL status: OK in 0.001 seconds
+[0m12:20:40.554445 [debug] [Thread-1 (]: Using duckdb connection "model.prisoner_dilemma.behavioral_drift"
+[0m12:20:40.554694 [debug] [Thread-4 (]: On model.prisoner_dilemma.tournament_summary: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "prisoner_dilemma", "target_name": "dev", "node_id": "model.prisoner_dilemma.tournament_summary"} */
+
+  
+    
+    
+
+    create  table
+      "prisoner_dilemma"."main_gold"."tournament_summary__dbt_tmp"
+  
+    as (
+      -- models/gold/tournament_summary.sql
+-- Classement final de toutes les stratégies sur l'ensemble du tournoi.
+-- Chaque ligne = une stratégie avec son score total, taux de coopération,
+-- nombre de victoires/défaites/nuls et rang.
+
+
+
+WITH matches AS (
+    SELECT * FROM "prisoner_dilemma"."main_silver"."stg_matches"
+),
+
+-- Vue du côté A (strategy_a est la stratégie d'intérêt)
+side_a AS (
+    SELECT
+        run_id,
+        strategy_a                      AS strategy,
+        total_score_a                   AS match_score,
+        coop_rate_a                     AS coop_rate,
+        avg_score_a                     AS avg_score_per_turn,
+        exploit_rate_a                  AS exploit_rate,
+        CASE WHEN winner = strategy_a THEN 1 ELSE 0 END AS win,
+        CASE WHEN winner = strategy_b THEN 1 ELSE 0 END AS loss,
+        CASE WHEN winner = 'draw'     THEN 1 ELSE 0 END AS draw
+    FROM matches
+),
+
+-- Vue du côté B (même stratégie jouée en position B)
+side_b AS (
+    SELECT
+        run_id,
+        strategy_b                      AS strategy,
+        total_score_b                   AS match_score,
+        coop_rate_b                     AS coop_rate,
+        avg_score_b                     AS avg_score_per_turn,
+        exploit_rate_b                  AS exploit_rate,
+        CASE WHEN winner = strategy_b THEN 1 ELSE 0 END AS win,
+        CASE WHEN winner = strategy_a THEN 1 ELSE 0 END AS loss,
+        CASE WHEN winner = 'draw'     THEN 1 ELSE 0 END AS draw
+    FROM matches
+),
+
+all_sides AS (
+    SELECT * FROM side_a
+    UNION ALL
+    SELECT * FROM side_b
+),
+
+aggregated AS (
+    SELECT
+        run_id,
+        strategy,
+        SUM(match_score)                    AS total_score,
+        AVG(avg_score_per_turn)             AS avg_score_per_turn,
+        AVG(coop_rate)                      AS avg_coop_rate,
+        AVG(exploit_rate)                   AS avg_exploit_rate,
+        COUNT(*)                            AS n_matches,
+        SUM(win)                            AS n_wins,
+        SUM(loss)                           AS n_losses,
+        SUM(draw)                           AS n_draws,
+        SUM(win) * 1.0 / COUNT(*)           AS win_rate,
+        (strategy LIKE 'ollama%')::INTEGER  AS is_ollama_agent
+    FROM all_sides
+    GROUP BY run_id, strategy
+),
+
+ranked AS (
+    SELECT
+        *,
+        RANK() OVER (PARTITION BY run_id ORDER BY total_score DESC) AS rank
+    FROM aggregated
+)
+
+SELECT * FROM ranked
+ORDER BY run_id, rank
+    );
+  
+  
+[0m12:20:40.555082 [debug] [Thread-2 (]: Using duckdb connection "model.prisoner_dilemma.forgiveness_index"
+[0m12:20:40.555320 [debug] [Thread-1 (]: On model.prisoner_dilemma.behavioral_drift: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "prisoner_dilemma", "target_name": "dev", "node_id": "model.prisoner_dilemma.behavioral_drift"} */
+
+  
+    
+    
+
+    create  table
+      "prisoner_dilemma"."main_gold"."behavioral_drift__dbt_tmp"
+  
+    as (
+      -- models/gold/behavioral_drift.sql
+-- Évolution du taux de coopération par tranche de 100 tours.
+-- Permet de détecter les "bascules" comportementales (Nash drift).
+
+
+
+WITH behavior AS (
+    SELECT * FROM "prisoner_dilemma"."main_silver"."int_behavior"
+),
+
+-- Agréger côté A par bucket
+side_a AS (
+    SELECT
+        run_id,
+        strategy_a                          AS strategy,
+        round_bucket_100,
+        AVG(cooperated_a::FLOAT)            AS coop_rate,
+        AVG(a_forgives::FLOAT)              AS forgiveness_rate,
+        AVG(a_retaliates::FLOAT)            AS retaliation_rate,
+        AVG(score_a)                        AS avg_score,
+        COUNT(*)                            AS n_turns
+    FROM behavior
+    GROUP BY run_id, strategy_a, round_bucket_100
+),
+
+-- Agréger côté B par bucket
+side_b AS (
+    SELECT
+        run_id,
+        strategy_b                          AS strategy,
+        round_bucket_100,
+        AVG(cooperated_b::FLOAT)            AS coop_rate,
+        AVG(b_forgives::FLOAT)              AS forgiveness_rate,
+        AVG(b_retaliates::FLOAT)            AS retaliation_rate,
+        AVG(score_b)                        AS avg_score,
+        COUNT(*)                            AS n_turns
+    FROM behavior
+    GROUP BY run_id, strategy_b, round_bucket_100
+),
+
+combined AS (
+    SELECT * FROM side_a
+    UNION ALL
+    SELECT * FROM side_b
+),
+
+aggregated AS (
+    SELECT
+        run_id,
+        strategy,
+        round_bucket_100,
+        -- Libellé lisible de la tranche (ex: "101-200")
+        (round_bucket_100 - 1) * 100 + 1 || '-' ||
+            round_bucket_100 * 100              AS round_range,
+        AVG(coop_rate)                          AS avg_coop_rate,
+        AVG(forgiveness_rate)                   AS avg_forgiveness_rate,
+        AVG(retaliation_rate)                   AS avg_retaliation_rate,
+        AVG(avg_score)                          AS avg_score,
+        SUM(n_turns)                            AS total_turns
+    FROM combined
+    GROUP BY run_id, strategy, round_bucket_100
+)
+
+SELECT * FROM aggregated
+ORDER BY run_id, strategy, round_bucket_100
+    );
+  
+  
+[0m12:20:40.555813 [debug] [Thread-2 (]: On model.prisoner_dilemma.forgiveness_index: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "prisoner_dilemma", "target_name": "dev", "node_id": "model.prisoner_dilemma.forgiveness_index"} */
+
+  
+    
+    
+
+    create  table
+      "prisoner_dilemma"."main_gold"."forgiveness_index__dbt_tmp"
+  
+    as (
+      -- models/gold/forgiveness_index.sql
+-- Index de clémence : fréquence à laquelle une stratégie revient à la coopération
+-- après avoir subi une trahison. Indicateur clé de la "bonté" d'une stratégie.
+
+
+
+WITH behavior AS (
+    SELECT * FROM "prisoner_dilemma"."main_silver"."int_behavior"
+),
+
+-- Occasions de pardon pour chaque stratégie côté A :
+-- tours où l'adversaire venait de trahir (prev_move_b = 'D')
+betrayal_responses_a AS (
+    SELECT
+        run_id,
+        strategy_a                              AS strategy,
+        SUM(a_forgives)                         AS n_forgiven,
+        SUM(a_retaliates)                       AS n_retaliated,
+        SUM(a_forgives) + SUM(a_retaliates)     AS n_betrayal_opportunities,
+        AVG(a_forgives::FLOAT)                  AS forgiveness_index,
+        AVG(a_retaliates::FLOAT)                AS retaliation_index
+    FROM behavior
+    WHERE prev_move_b = 'D'  -- seulement les tours après une trahison adverse
+    GROUP BY run_id, strategy_a
+),
+
+betrayal_responses_b AS (
+    SELECT
+        run_id,
+        strategy_b                              AS strategy,
+        SUM(b_forgives)                         AS n_forgiven,
+        SUM(b_retaliates)                       AS n_retaliated,
+        SUM(b_forgives) + SUM(b_retaliates)     AS n_betrayal_opportunities,
+        AVG(b_forgives::FLOAT)                  AS forgiveness_index,
+        AVG(b_retaliates::FLOAT)                AS retaliation_index
+    FROM behavior
+    WHERE prev_move_a = 'D'
+    GROUP BY run_id, strategy_b
+),
+
+combined AS (
+    SELECT * FROM betrayal_responses_a
+    UNION ALL
+    SELECT * FROM betrayal_responses_b
+),
+
+aggregated AS (
+    SELECT
+        run_id,
+        strategy,
+        SUM(n_forgiven)                             AS total_forgiven,
+        SUM(n_retaliated)                           AS total_retaliated,
+        SUM(n_betrayal_opportunities)               AS total_betrayal_opportunities,
+
+        -- Forgiveness index : prob. de coopérer après avoir été trahi
+        AVG(forgiveness_index)                      AS forgiveness_index,
+
+        -- Retaliation index : prob. de trahir après avoir été trahi
+        AVG(retaliation_index)                      AS retaliation_index,
+
+        -- Ratio forgive/retaliate (> 1 = stratégie clémente, < 1 = vindicative)
+        CASE
+            WHEN SUM(n_retaliated) > 0
+            THEN SUM(n_forgiven)::FLOAT / SUM(n_retaliated)
+            ELSE NULL
+        END AS forgive_retaliate_ratio,
+
+        -- Classification comportementale
+        CASE
+            WHEN AVG(forgiveness_index) >= 0.7 THEN 'très_clément'
+            WHEN AVG(forgiveness_index) >= 0.4 THEN 'modéré'
+            WHEN AVG(forgiveness_index) >= 0.1 THEN 'vindicatif'
+            ELSE 'implacable'
+        END AS behavior_class
+
+    FROM combined
+    GROUP BY run_id, strategy
+)
+
+SELECT * FROM aggregated
+ORDER BY run_id, forgiveness_index DESC
+    );
+  
+  
+[0m12:20:40.557405 [debug] [Thread-3 (]: SQL status: OK in 0.002 seconds
+[0m12:20:40.559114 [debug] [Thread-3 (]: Using duckdb connection "model.prisoner_dilemma.matchup_matrix"
+[0m12:20:40.559332 [debug] [Thread-3 (]: On model.prisoner_dilemma.matchup_matrix: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "prisoner_dilemma", "target_name": "dev", "node_id": "model.prisoner_dilemma.matchup_matrix"} */
+alter table "prisoner_dilemma"."main_gold"."matchup_matrix__dbt_tmp" rename to "matchup_matrix"
+[0m12:20:40.559519 [debug] [Thread-2 (]: SQL status: OK in 0.003 seconds
+[0m12:20:40.559696 [debug] [Thread-4 (]: SQL status: OK in 0.004 seconds
+[0m12:20:40.559853 [debug] [Thread-1 (]: SQL status: OK in 0.004 seconds
+[0m12:20:40.561258 [debug] [Thread-2 (]: Using duckdb connection "model.prisoner_dilemma.forgiveness_index"
+[0m12:20:40.561425 [debug] [Thread-3 (]: SQL status: OK in 0.001 seconds
+[0m12:20:40.562692 [debug] [Thread-4 (]: Using duckdb connection "model.prisoner_dilemma.tournament_summary"
+[0m12:20:40.564126 [debug] [Thread-1 (]: Using duckdb connection "model.prisoner_dilemma.behavioral_drift"
+[0m12:20:40.564313 [debug] [Thread-2 (]: On model.prisoner_dilemma.forgiveness_index: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "prisoner_dilemma", "target_name": "dev", "node_id": "model.prisoner_dilemma.forgiveness_index"} */
+alter table "prisoner_dilemma"."main_gold"."forgiveness_index__dbt_tmp" rename to "forgiveness_index"
+[0m12:20:40.565086 [debug] [Thread-3 (]: On model.prisoner_dilemma.matchup_matrix: COMMIT
+[0m12:20:40.565279 [debug] [Thread-4 (]: On model.prisoner_dilemma.tournament_summary: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "prisoner_dilemma", "target_name": "dev", "node_id": "model.prisoner_dilemma.tournament_summary"} */
+alter table "prisoner_dilemma"."main_gold"."tournament_summary__dbt_tmp" rename to "tournament_summary"
+[0m12:20:40.565478 [debug] [Thread-1 (]: On model.prisoner_dilemma.behavioral_drift: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "prisoner_dilemma", "target_name": "dev", "node_id": "model.prisoner_dilemma.behavioral_drift"} */
+alter table "prisoner_dilemma"."main_gold"."behavioral_drift__dbt_tmp" rename to "behavioral_drift"
+[0m12:20:40.565731 [debug] [Thread-3 (]: Using duckdb connection "model.prisoner_dilemma.matchup_matrix"
+[0m12:20:40.565941 [debug] [Thread-2 (]: SQL status: OK in 0.000 seconds
+[0m12:20:40.566102 [debug] [Thread-4 (]: SQL status: OK in 0.000 seconds
+[0m12:20:40.566295 [debug] [Thread-3 (]: On model.prisoner_dilemma.matchup_matrix: COMMIT
+[0m12:20:40.566447 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m12:20:40.567103 [debug] [Thread-2 (]: On model.prisoner_dilemma.forgiveness_index: COMMIT
+[0m12:20:40.567769 [debug] [Thread-4 (]: On model.prisoner_dilemma.tournament_summary: COMMIT
+[0m12:20:40.568500 [debug] [Thread-1 (]: On model.prisoner_dilemma.behavioral_drift: COMMIT
+[0m12:20:40.568684 [debug] [Thread-2 (]: Using duckdb connection "model.prisoner_dilemma.forgiveness_index"
+[0m12:20:40.568846 [debug] [Thread-3 (]: SQL status: OK in 0.001 seconds
+[0m12:20:40.568984 [debug] [Thread-4 (]: Using duckdb connection "model.prisoner_dilemma.tournament_summary"
+[0m12:20:40.569141 [debug] [Thread-1 (]: Using duckdb connection "model.prisoner_dilemma.behavioral_drift"
+[0m12:20:40.569294 [debug] [Thread-2 (]: On model.prisoner_dilemma.forgiveness_index: COMMIT
+[0m12:20:40.571115 [debug] [Thread-3 (]: Using duckdb connection "model.prisoner_dilemma.matchup_matrix"
+[0m12:20:40.571279 [debug] [Thread-4 (]: On model.prisoner_dilemma.tournament_summary: COMMIT
+[0m12:20:40.571436 [debug] [Thread-1 (]: On model.prisoner_dilemma.behavioral_drift: COMMIT
+[0m12:20:40.571636 [debug] [Thread-3 (]: On model.prisoner_dilemma.matchup_matrix: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "prisoner_dilemma", "target_name": "dev", "node_id": "model.prisoner_dilemma.matchup_matrix"} */
+
+      drop table if exists "prisoner_dilemma"."main_gold"."matchup_matrix__dbt_backup" cascade
+    
+[0m12:20:40.571814 [debug] [Thread-2 (]: SQL status: OK in 0.000 seconds
+[0m12:20:40.572023 [debug] [Thread-4 (]: SQL status: OK in 0.000 seconds
+[0m12:20:40.572225 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m12:20:40.573226 [debug] [Thread-2 (]: Using duckdb connection "model.prisoner_dilemma.forgiveness_index"
+[0m12:20:40.573383 [debug] [Thread-3 (]: SQL status: OK in 0.001 seconds
+[0m12:20:40.574401 [debug] [Thread-4 (]: Using duckdb connection "model.prisoner_dilemma.tournament_summary"
+[0m12:20:40.575352 [debug] [Thread-1 (]: Using duckdb connection "model.prisoner_dilemma.behavioral_drift"
+[0m12:20:40.575517 [debug] [Thread-2 (]: On model.prisoner_dilemma.forgiveness_index: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "prisoner_dilemma", "target_name": "dev", "node_id": "model.prisoner_dilemma.forgiveness_index"} */
+
+      drop table if exists "prisoner_dilemma"."main_gold"."forgiveness_index__dbt_backup" cascade
+    
+[0m12:20:40.576123 [debug] [Thread-3 (]: On model.prisoner_dilemma.matchup_matrix: Close
+[0m12:20:40.576286 [debug] [Thread-4 (]: On model.prisoner_dilemma.tournament_summary: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "prisoner_dilemma", "target_name": "dev", "node_id": "model.prisoner_dilemma.tournament_summary"} */
+
+      drop table if exists "prisoner_dilemma"."main_gold"."tournament_summary__dbt_backup" cascade
+    
+[0m12:20:40.576450 [debug] [Thread-1 (]: On model.prisoner_dilemma.behavioral_drift: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "prisoner_dilemma", "target_name": "dev", "node_id": "model.prisoner_dilemma.behavioral_drift"} */
+
+      drop table if exists "prisoner_dilemma"."main_gold"."behavioral_drift__dbt_backup" cascade
+    
+[0m12:20:40.576730 [debug] [Thread-2 (]: SQL status: OK in 0.000 seconds
+[0m12:20:40.576958 [debug] [Thread-3 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '0874babe-8ebb-48b0-b94e-69d9209d7f54', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x107868440>]}
+[0m12:20:40.577124 [debug] [Thread-4 (]: SQL status: OK in 0.000 seconds
+[0m12:20:40.577721 [debug] [Thread-2 (]: On model.prisoner_dilemma.forgiveness_index: Close
+[0m12:20:40.577932 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m12:20:40.578152 [info ] [Thread-3 (]: 5 of 8 OK created sql table model main_gold.matchup_matrix ..................... [[32mOK[0m in 0.04s]
+[0m12:20:40.578742 [debug] [Thread-4 (]: On model.prisoner_dilemma.tournament_summary: Close
+[0m12:20:40.578960 [debug] [Thread-2 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '0874babe-8ebb-48b0-b94e-69d9209d7f54', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10748b860>]}
+[0m12:20:40.579490 [debug] [Thread-1 (]: On model.prisoner_dilemma.behavioral_drift: Close
+[0m12:20:40.579704 [debug] [Thread-3 (]: Finished running node model.prisoner_dilemma.matchup_matrix
+[0m12:20:40.579974 [debug] [Thread-4 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '0874babe-8ebb-48b0-b94e-69d9209d7f54', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1073a6000>]}
+[0m12:20:40.580190 [info ] [Thread-2 (]: 8 of 8 OK created sql table model main_gold.forgiveness_index .................. [[32mOK[0m in 0.04s]
+[0m12:20:40.580491 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '0874babe-8ebb-48b0-b94e-69d9209d7f54', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x107868440>]}
+[0m12:20:40.580758 [info ] [Thread-4 (]: 6 of 8 OK created sql table model main_gold.tournament_summary ................. [[32mOK[0m in 0.05s]
+[0m12:20:40.581016 [debug] [Thread-2 (]: Finished running node model.prisoner_dilemma.forgiveness_index
+[0m12:20:40.581304 [info ] [Thread-1 (]: 7 of 8 OK created sql table model main_gold.behavioral_drift ................... [[32mOK[0m in 0.04s]
+[0m12:20:40.581552 [debug] [Thread-4 (]: Finished running node model.prisoner_dilemma.tournament_summary
+[0m12:20:40.581829 [debug] [Thread-1 (]: Finished running node model.prisoner_dilemma.behavioral_drift
+[0m12:20:40.582584 [debug] [MainThread]: Using duckdb connection "master"
+[0m12:20:40.582722 [debug] [MainThread]: On master: BEGIN
+[0m12:20:40.582842 [debug] [MainThread]: Opening a new connection, currently in state closed
+[0m12:20:40.583119 [debug] [MainThread]: SQL status: OK in 0.000 seconds
+[0m12:20:40.583249 [debug] [MainThread]: On master: COMMIT
+[0m12:20:40.583373 [debug] [MainThread]: Using duckdb connection "master"
+[0m12:20:40.583484 [debug] [MainThread]: On master: COMMIT
+[0m12:20:40.583691 [debug] [MainThread]: SQL status: OK in 0.000 seconds
+[0m12:20:40.583837 [debug] [MainThread]: On master: Close
+[0m12:20:40.584021 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m12:20:40.584144 [debug] [MainThread]: Connection 'model.prisoner_dilemma.behavioral_drift' was properly closed.
+[0m12:20:40.584258 [debug] [MainThread]: Connection 'model.prisoner_dilemma.forgiveness_index' was properly closed.
+[0m12:20:40.584368 [debug] [MainThread]: Connection 'model.prisoner_dilemma.matchup_matrix' was properly closed.
+[0m12:20:40.584473 [debug] [MainThread]: Connection 'model.prisoner_dilemma.tournament_summary' was properly closed.
+[0m12:20:40.584639 [info ] [MainThread]: 
+[0m12:20:40.584779 [info ] [MainThread]: Finished running 7 table models, 1 view model in 0 hours 0 minutes and 0.31 seconds (0.31s).
+[0m12:20:40.585476 [debug] [MainThread]: Command end result
+[0m12:20:40.600291 [debug] [MainThread]: Wrote artifact WritableManifest to /Users/yohan/cours/M2 (Ynov)/ETL/Projet 2/dbt_project/target/manifest.json
+[0m12:20:40.601952 [debug] [MainThread]: Wrote artifact SemanticManifest to /Users/yohan/cours/M2 (Ynov)/ETL/Projet 2/dbt_project/target/semantic_manifest.json
+[0m12:20:40.604905 [debug] [MainThread]: Wrote artifact RunExecutionResult to /Users/yohan/cours/M2 (Ynov)/ETL/Projet 2/dbt_project/target/run_results.json
+[0m12:20:40.605060 [info ] [MainThread]: 
+[0m12:20:40.605230 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m12:20:40.605360 [info ] [MainThread]: 
+[0m12:20:40.605503 [info ] [MainThread]: Done. PASS=8 WARN=0 ERROR=0 SKIP=0 NO-OP=0 TOTAL=8
+[0m12:20:40.605748 [warn ] [MainThread]: [[33mWARNING[0m][DeprecationsSummary]: Deprecated functionality
+Summary of encountered deprecations:
+- MissingArgumentsPropertyInGenericTestDeprecation: 2 occurrences
+To see all deprecation instances instead of just the first occurrence of each,
+run command again with the `--show-all-deprecations` flag. You may also need to
+run with `--no-partial-parse` as some deprecations are only encountered during
+parsing.
+[0m12:20:40.608002 [debug] [MainThread]: Resource report: {"command_name": "run", "command_success": true, "command_wall_clock_time": 2.388502, "process_in_blocks": "0", "process_kernel_time": 0.272962, "process_mem_max_rss": "210927616", "process_out_blocks": "0", "process_user_time": 1.742678}
+[0m12:20:40.608229 [debug] [MainThread]: Command `dbt run` succeeded at 12:20:40.608189 after 2.39 seconds
+[0m12:20:40.608404 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1072ded20>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1072feb40>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1072ffd10>]}
+[0m12:20:40.608569 [debug] [MainThread]: Flushing usage events
+[0m12:20:41.187867 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m13:57:05.159627 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10886b6b0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x108fae330>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x108fadfa0>]}
+
+
+============================== 13:57:05.162650 | c1ff94bf-025b-48a2-80b5-767be703cbbf ==============================
+[0m13:57:05.162650 [info ] [MainThread]: Running with dbt=1.11.11
+[0m13:57:05.162979 [debug] [MainThread]: running dbt with arguments {'debug': 'False', 'write_json': 'True', 'no_print': 'None', 'static_parser': 'True', 'quiet': 'False', 'log_cache_events': 'False', 'partial_parse': 'True', 'introspect': 'True', 'use_colors': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'profiles_dir': '/Users/yohan/cours/M2 (Ynov)/ETL/Projet 2/dbt_project', 'send_anonymous_usage_stats': 'True', 'log_format': 'default', 'printer_width': '80', 'cache_selected_only': 'False', 'empty': 'False', 'use_experimental_parser': 'False', 'log_path': '/Users/yohan/cours/M2 (Ynov)/ETL/Projet 2/dbt_project/logs', 'indirect_selection': 'eager', 'fail_fast': 'False', 'version_check': 'True', 'invocation_command': 'dbt run', 'warn_error': 'None'}
+[0m13:57:05.391363 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': 'c1ff94bf-025b-48a2-80b5-767be703cbbf', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1082172f0>]}
+[0m13:57:05.420175 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': 'c1ff94bf-025b-48a2-80b5-767be703cbbf', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x108bf3e00>]}
+[0m13:57:05.421502 [info ] [MainThread]: Registered adapter: duckdb=1.10.1
+[0m13:57:05.512303 [debug] [MainThread]: checksum: 30a8cc8fdcbf66701b0944d4ccce3fa46dd04b61e5df68b9f16d57b2e0e3f0be, vars: {}, profile: , target: , version: 1.11.11
+[0m13:57:05.577391 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m13:57:05.577603 [debug] [MainThread]: Nothing changed, skipping partial parsing.
+[0m13:57:05.577732 [debug] [MainThread]: Partial parsing enabled, no changes found, skipping parsing
+[0m13:57:05.595339 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': 'c1ff94bf-025b-48a2-80b5-767be703cbbf', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1093b4230>]}
+[0m13:57:05.632956 [debug] [MainThread]: Wrote artifact WritableManifest to /Users/yohan/cours/M2 (Ynov)/ETL/Projet 2/dbt_project/target/manifest.json
+[0m13:57:05.637676 [debug] [MainThread]: Wrote artifact SemanticManifest to /Users/yohan/cours/M2 (Ynov)/ETL/Projet 2/dbt_project/target/semantic_manifest.json
+[0m13:57:05.649862 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': 'c1ff94bf-025b-48a2-80b5-767be703cbbf', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1093d9850>]}
+[0m13:57:05.650425 [info ] [MainThread]: Found 8 models, 2 data tests, 485 macros
+[0m13:57:05.650826 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'c1ff94bf-025b-48a2-80b5-767be703cbbf', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1095d7c50>]}
+[0m13:57:05.651780 [info ] [MainThread]: 
+[0m13:57:05.653776 [info ] [MainThread]: Concurrency: 4 threads (target='dev')
+[0m13:57:05.655711 [info ] [MainThread]: 
+[0m13:57:05.656048 [debug] [MainThread]: Acquiring new duckdb connection 'master'
+[0m13:57:05.658699 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_prisoner_dilemma'
+[0m13:57:05.658941 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_prisoner_dilemma'
+[0m13:57:05.659243 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_prisoner_dilemma'
+[0m13:57:05.708185 [debug] [ThreadPool]: Using duckdb connection "list_prisoner_dilemma"
+[0m13:57:05.708402 [debug] [ThreadPool]: Using duckdb connection "list_prisoner_dilemma"
+[0m13:57:05.708564 [debug] [ThreadPool]: Using duckdb connection "list_prisoner_dilemma"
+[0m13:57:05.708739 [debug] [ThreadPool]: On list_prisoner_dilemma: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "prisoner_dilemma", "target_name": "dev", "connection_name": "list_prisoner_dilemma"} */
+
+    
+    select schema_name
+    from system.information_schema.schemata
+    
+    where lower(catalog_name) = '"prisoner_dilemma"'
+    
+  
+  
+[0m13:57:05.708921 [debug] [ThreadPool]: On list_prisoner_dilemma: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "prisoner_dilemma", "target_name": "dev", "connection_name": "list_prisoner_dilemma"} */
+
+    
+    select schema_name
+    from system.information_schema.schemata
+    
+    where lower(catalog_name) = '"prisoner_dilemma"'
+    
+  
+  
+[0m13:57:05.709097 [debug] [ThreadPool]: On list_prisoner_dilemma: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "prisoner_dilemma", "target_name": "dev", "connection_name": "list_prisoner_dilemma"} */
+
+    
+    select schema_name
+    from system.information_schema.schemata
+    
+    where lower(catalog_name) = '"prisoner_dilemma"'
+    
+  
+  
+[0m13:57:05.709238 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m13:57:05.709370 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m13:57:05.709485 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m13:57:05.719995 [debug] [ThreadPool]: DuckDB adapter: duckdb error: IO Error: Could not set lock on file "/Users/yohan/cours/M2 (Ynov)/ETL/Projet 2/data/prisoner_dilemma.duckdb": Conflicting lock is held in /Library/Frameworks/Python.framework/Versions/3.12/Resources/Python.app/Contents/MacOS/Python (PID 76871) by user yohan. However, you would be able to open this database in read-only mode, e.g. by using the -readonly parameter in the CLI. See also https://duckdb.org/docs/stable/connect/concurrency
+[0m13:57:05.720235 [debug] [ThreadPool]: DuckDB adapter: Error running SQL: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "prisoner_dilemma", "target_name": "dev", "connection_name": "list_prisoner_dilemma"} */
+
+    
+    select schema_name
+    from system.information_schema.schemata
+    
+    where lower(catalog_name) = '"prisoner_dilemma"'
+    
+  
+  
+[0m13:57:05.720377 [debug] [ThreadPool]: DuckDB adapter: Rolling back transaction.
+[0m13:57:05.720500 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m13:57:05.722760 [debug] [ThreadPool]: DuckDB adapter: duckdb error: IO Error: Could not set lock on file "/Users/yohan/cours/M2 (Ynov)/ETL/Projet 2/data/prisoner_dilemma.duckdb": Conflicting lock is held in /Library/Frameworks/Python.framework/Versions/3.12/Resources/Python.app/Contents/MacOS/Python (PID 76871) by user yohan. However, you would be able to open this database in read-only mode, e.g. by using the -readonly parameter in the CLI. See also https://duckdb.org/docs/stable/connect/concurrency
+[0m13:57:05.722936 [debug] [ThreadPool]: DuckDB adapter: Error running SQL: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "prisoner_dilemma", "target_name": "dev", "connection_name": "list_prisoner_dilemma"} */
+
+    
+    select schema_name
+    from system.information_schema.schemata
+    
+    where lower(catalog_name) = '"prisoner_dilemma"'
+    
+  
+  
+[0m13:57:05.723059 [debug] [ThreadPool]: DuckDB adapter: Rolling back transaction.
+[0m13:57:05.723172 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m13:57:05.725325 [debug] [ThreadPool]: DuckDB adapter: duckdb error: IO Error: Could not set lock on file "/Users/yohan/cours/M2 (Ynov)/ETL/Projet 2/data/prisoner_dilemma.duckdb": Conflicting lock is held in /Library/Frameworks/Python.framework/Versions/3.12/Resources/Python.app/Contents/MacOS/Python (PID 76871) by user yohan. However, you would be able to open this database in read-only mode, e.g. by using the -readonly parameter in the CLI. See also https://duckdb.org/docs/stable/connect/concurrency
+[0m13:57:05.725545 [debug] [ThreadPool]: DuckDB adapter: Error running SQL: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "prisoner_dilemma", "target_name": "dev", "connection_name": "list_prisoner_dilemma"} */
+
+    
+    select schema_name
+    from system.information_schema.schemata
+    
+    where lower(catalog_name) = '"prisoner_dilemma"'
+    
+  
+  
+[0m13:57:05.725716 [debug] [ThreadPool]: DuckDB adapter: Rolling back transaction.
+[0m13:57:05.725843 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m13:57:05.728257 [debug] [ThreadPool]: DuckDB adapter: duckdb error: IO Error: Could not set lock on file "/Users/yohan/cours/M2 (Ynov)/ETL/Projet 2/data/prisoner_dilemma.duckdb": Conflicting lock is held in /Library/Frameworks/Python.framework/Versions/3.12/Resources/Python.app/Contents/MacOS/Python (PID 76871) by user yohan. However, you would be able to open this database in read-only mode, e.g. by using the -readonly parameter in the CLI. See also https://duckdb.org/docs/stable/connect/concurrency
+[0m13:57:05.728512 [debug] [ThreadPool]: DuckDB adapter: Error running SQL: macro list_schemas
+[0m13:57:05.728683 [debug] [ThreadPool]: DuckDB adapter: Rolling back transaction.
+[0m13:57:05.728819 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m13:57:05.731124 [debug] [ThreadPool]: DuckDB adapter: duckdb error: IO Error: Could not set lock on file "/Users/yohan/cours/M2 (Ynov)/ETL/Projet 2/data/prisoner_dilemma.duckdb": Conflicting lock is held in /Library/Frameworks/Python.framework/Versions/3.12/Resources/Python.app/Contents/MacOS/Python (PID 76871) by user yohan. However, you would be able to open this database in read-only mode, e.g. by using the -readonly parameter in the CLI. See also https://duckdb.org/docs/stable/connect/concurrency
+[0m13:57:05.731332 [debug] [ThreadPool]: DuckDB adapter: Error running SQL: macro list_schemas
+[0m13:57:05.731461 [debug] [ThreadPool]: DuckDB adapter: Rolling back transaction.
+[0m13:57:05.731577 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m13:57:05.733828 [debug] [ThreadPool]: DuckDB adapter: duckdb error: IO Error: Could not set lock on file "/Users/yohan/cours/M2 (Ynov)/ETL/Projet 2/data/prisoner_dilemma.duckdb": Conflicting lock is held in /Library/Frameworks/Python.framework/Versions/3.12/Resources/Python.app/Contents/MacOS/Python (PID 76871) by user yohan. However, you would be able to open this database in read-only mode, e.g. by using the -readonly parameter in the CLI. See also https://duckdb.org/docs/stable/connect/concurrency
+[0m13:57:05.734008 [debug] [ThreadPool]: DuckDB adapter: Error running SQL: macro list_schemas
+[0m13:57:05.734126 [debug] [ThreadPool]: DuckDB adapter: Rolling back transaction.
+[0m13:57:05.734238 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m13:57:05.741406 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m13:57:05.741550 [debug] [MainThread]: Connection 'list_prisoner_dilemma' was properly closed.
+[0m13:57:05.741665 [debug] [MainThread]: Connection 'list_prisoner_dilemma' was properly closed.
+[0m13:57:05.741771 [debug] [MainThread]: Connection 'list_prisoner_dilemma' was properly closed.
+[0m13:57:05.741895 [info ] [MainThread]: 
+[0m13:57:05.742049 [info ] [MainThread]: Finished running  in 0 hours 0 minutes and 0.09 seconds (0.09s).
+[0m13:57:05.742280 [error] [MainThread]: Encountered an error:
+IO Error: Could not set lock on file "/Users/yohan/cours/M2 (Ynov)/ETL/Projet 2/data/prisoner_dilemma.duckdb": Conflicting lock is held in /Library/Frameworks/Python.framework/Versions/3.12/Resources/Python.app/Contents/MacOS/Python (PID 76871) by user yohan. However, you would be able to open this database in read-only mode, e.g. by using the -readonly parameter in the CLI. See also https://duckdb.org/docs/stable/connect/concurrency
+[0m13:57:05.755145 [error] [MainThread]: Traceback (most recent call last):
+  File "/Users/yohan/cours/M2 (Ynov)/ETL/Projet 2/venv/lib/python3.12/site-packages/dbt/adapters/duckdb/connections.py", line 95, in exception_handler
+    yield
+  File "/Users/yohan/cours/M2 (Ynov)/ETL/Projet 2/venv/lib/python3.12/site-packages/dbt/adapters/sql/connections.py", line 147, in add_query
+    cursor = connection.handle.cursor()
+             ^^^^^^^^^^^^^^^^^
+  File "/Users/yohan/cours/M2 (Ynov)/ETL/Projet 2/venv/lib/python3.12/site-packages/dbt/adapters/contracts/connection.py", line 96, in handle
+    self._handle.resolve(self)
+  File "/Users/yohan/cours/M2 (Ynov)/ETL/Projet 2/venv/lib/python3.12/site-packages/dbt/adapters/contracts/connection.py", line 120, in resolve
+    return self.opener(connection)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/yohan/cours/M2 (Ynov)/ETL/Projet 2/venv/lib/python3.12/site-packages/dbt/adapters/duckdb/connections.py", line 53, in open
+    connection.handle = cls._ENV.handle()
+                        ^^^^^^^^^^^^^^^^^
+  File "/Users/yohan/cours/M2 (Ynov)/ETL/Projet 2/venv/lib/python3.12/site-packages/dbt/adapters/duckdb/environments/local.py", line 75, in handle
+    self.conn = self.initialize_db(self.creds, self._plugins)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/yohan/cours/M2 (Ynov)/ETL/Projet 2/venv/lib/python3.12/site-packages/dbt/adapters/duckdb/environments/__init__.py", line 159, in initialize_db
+    conn = duckdb.connect(creds.path, read_only=False, config=config)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_duckdb.IOException: IO Error: Could not set lock on file "/Users/yohan/cours/M2 (Ynov)/ETL/Projet 2/data/prisoner_dilemma.duckdb": Conflicting lock is held in /Library/Frameworks/Python.framework/Versions/3.12/Resources/Python.app/Contents/MacOS/Python (PID 76871) by user yohan. However, you would be able to open this database in read-only mode, e.g. by using the -readonly parameter in the CLI. See also https://duckdb.org/docs/stable/connect/concurrency
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/yohan/cours/M2 (Ynov)/ETL/Projet 2/venv/lib/python3.12/site-packages/dbt/adapters/duckdb/connections.py", line 95, in exception_handler
+    yield
+  File "/Users/yohan/cours/M2 (Ynov)/ETL/Projet 2/venv/lib/python3.12/site-packages/dbt/adapters/base/impl.py", line 1357, in execute_macro
+    result = macro_function(**kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/yohan/cours/M2 (Ynov)/ETL/Projet 2/venv/lib/python3.12/site-packages/dbt_common/clients/jinja.py", line 427, in __call__
+    return self.call_macro(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/yohan/cours/M2 (Ynov)/ETL/Projet 2/venv/lib/python3.12/site-packages/dbt_common/clients/jinja.py", line 395, in call_macro
+    return macro(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/yohan/cours/M2 (Ynov)/ETL/Projet 2/venv/lib/python3.12/site-packages/jinja2/runtime.py", line 770, in __call__
+    return self._invoke(arguments, autoescape)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/yohan/cours/M2 (Ynov)/ETL/Projet 2/venv/lib/python3.12/site-packages/jinja2/runtime.py", line 784, in _invoke
+    rv = self._func(*arguments)
+         ^^^^^^^^^^^^^^^^^^^^^^
+  File "<template>", line 20, in macro
+  File "/Users/yohan/cours/M2 (Ynov)/ETL/Projet 2/venv/lib/python3.12/site-packages/jinja2/sandbox.py", line 401, in call
+    return __context.call(__obj, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/yohan/cours/M2 (Ynov)/ETL/Projet 2/venv/lib/python3.12/site-packages/jinja2/runtime.py", line 303, in call
+    return __obj(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/yohan/cours/M2 (Ynov)/ETL/Projet 2/venv/lib/python3.12/site-packages/dbt/clients/jinja.py", line 82, in __call__
+    return self.call_macro(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/yohan/cours/M2 (Ynov)/ETL/Projet 2/venv/lib/python3.12/site-packages/dbt_common/clients/jinja.py", line 395, in call_macro
+    return macro(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/yohan/cours/M2 (Ynov)/ETL/Projet 2/venv/lib/python3.12/site-packages/jinja2/runtime.py", line 770, in __call__
+    return self._invoke(arguments, autoescape)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/yohan/cours/M2 (Ynov)/ETL/Projet 2/venv/lib/python3.12/site-packages/jinja2/runtime.py", line 784, in _invoke
+    rv = self._func(*arguments)
+         ^^^^^^^^^^^^^^^^^^^^^^
+  File "<template>", line 50, in macro
+  File "/Users/yohan/cours/M2 (Ynov)/ETL/Projet 2/venv/lib/python3.12/site-packages/jinja2/sandbox.py", line 401, in call
+    return __context.call(__obj, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/yohan/cours/M2 (Ynov)/ETL/Projet 2/venv/lib/python3.12/site-packages/jinja2/runtime.py", line 303, in call
+    return __obj(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/yohan/cours/M2 (Ynov)/ETL/Projet 2/venv/lib/python3.12/site-packages/dbt/clients/jinja.py", line 82, in __call__
+    return self.call_macro(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/yohan/cours/M2 (Ynov)/ETL/Projet 2/venv/lib/python3.12/site-packages/dbt_common/clients/jinja.py", line 395, in call_macro
+    return macro(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/yohan/cours/M2 (Ynov)/ETL/Projet 2/venv/lib/python3.12/site-packages/jinja2/runtime.py", line 770, in __call__
+    return self._invoke(arguments, autoescape)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/yohan/cours/M2 (Ynov)/ETL/Projet 2/venv/lib/python3.12/site-packages/jinja2/runtime.py", line 784, in _invoke
+    rv = self._func(*arguments)
+         ^^^^^^^^^^^^^^^^^^^^^^
+  File "<template>", line 33, in macro
+  File "/Users/yohan/cours/M2 (Ynov)/ETL/Projet 2/venv/lib/python3.12/site-packages/jinja2/sandbox.py", line 401, in call
+    return __context.call(__obj, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/yohan/cours/M2 (Ynov)/ETL/Projet 2/venv/lib/python3.12/site-packages/jinja2/runtime.py", line 303, in call
+    return __obj(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/yohan/cours/M2 (Ynov)/ETL/Projet 2/venv/lib/python3.12/site-packages/dbt/clients/jinja.py", line 82, in __call__
+    return self.call_macro(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/yohan/cours/M2 (Ynov)/ETL/Projet 2/venv/lib/python3.12/site-packages/dbt_common/clients/jinja.py", line 395, in call_macro
+    return macro(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/yohan/cours/M2 (Ynov)/ETL/Projet 2/venv/lib/python3.12/site-packages/jinja2/runtime.py", line 770, in __call__
+    return self._invoke(arguments, autoescape)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/yohan/cours/M2 (Ynov)/ETL/Projet 2/venv/lib/python3.12/site-packages/jinja2/runtime.py", line 784, in _invoke
+    rv = self._func(*arguments)
+         ^^^^^^^^^^^^^^^^^^^^^^
+  File "<template>", line 52, in macro
+  File "/Users/yohan/cours/M2 (Ynov)/ETL/Projet 2/venv/lib/python3.12/site-packages/jinja2/sandbox.py", line 401, in call
+    return __context.call(__obj, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/yohan/cours/M2 (Ynov)/ETL/Projet 2/venv/lib/python3.12/site-packages/jinja2/runtime.py", line 303, in call
+    return __obj(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/yohan/cours/M2 (Ynov)/ETL/Projet 2/venv/lib/python3.12/site-packages/dbt_common/record.py", line 538, in record_replay_wrapper
+    return func_to_record(*call_args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/yohan/cours/M2 (Ynov)/ETL/Projet 2/venv/lib/python3.12/site-packages/dbt/adapters/base/impl.py", line 508, in execute
+    return self.connections.execute(sql=sql, auto_begin=auto_begin, fetch=fetch, limit=limit)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/yohan/cours/M2 (Ynov)/ETL/Projet 2/venv/lib/python3.12/site-packages/dbt/adapters/duckdb/connections.py", line 130, in execute
+    return super().execute(sql, auto_begin, fetch, limit)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/yohan/cours/M2 (Ynov)/ETL/Projet 2/venv/lib/python3.12/site-packages/dbt/adapters/sql/connections.py", line 219, in execute
+    _, cursor = self.add_query(sql, auto_begin)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/yohan/cours/M2 (Ynov)/ETL/Projet 2/venv/lib/python3.12/site-packages/dbt/adapters/sql/connections.py", line 131, in add_query
+    with self.exception_handler(sql):
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/contextlib.py", line 158, in __exit__
+    self.gen.throw(value)
+  File "/Users/yohan/cours/M2 (Ynov)/ETL/Projet 2/venv/lib/python3.12/site-packages/dbt/adapters/duckdb/connections.py", line 102, in exception_handler
+    self.rollback_if_open()
+  File "/Users/yohan/cours/M2 (Ynov)/ETL/Projet 2/venv/lib/python3.12/site-packages/dbt/adapters/base/connections.py", line 125, in rollback_if_open
+    if conn is not None and conn.handle and conn.transaction_open:
+                            ^^^^^^^^^^^
+  File "/Users/yohan/cours/M2 (Ynov)/ETL/Projet 2/venv/lib/python3.12/site-packages/dbt/adapters/contracts/connection.py", line 96, in handle
+    self._handle.resolve(self)
+  File "/Users/yohan/cours/M2 (Ynov)/ETL/Projet 2/venv/lib/python3.12/site-packages/dbt/adapters/contracts/connection.py", line 120, in resolve
+    return self.opener(connection)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/yohan/cours/M2 (Ynov)/ETL/Projet 2/venv/lib/python3.12/site-packages/dbt/adapters/duckdb/connections.py", line 53, in open
+    connection.handle = cls._ENV.handle()
+                        ^^^^^^^^^^^^^^^^^
+  File "/Users/yohan/cours/M2 (Ynov)/ETL/Projet 2/venv/lib/python3.12/site-packages/dbt/adapters/duckdb/environments/local.py", line 75, in handle
+    self.conn = self.initialize_db(self.creds, self._plugins)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/yohan/cours/M2 (Ynov)/ETL/Projet 2/venv/lib/python3.12/site-packages/dbt/adapters/duckdb/environments/__init__.py", line 159, in initialize_db
+    conn = duckdb.connect(creds.path, read_only=False, config=config)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_duckdb.IOException: IO Error: Could not set lock on file "/Users/yohan/cours/M2 (Ynov)/ETL/Projet 2/data/prisoner_dilemma.duckdb": Conflicting lock is held in /Library/Frameworks/Python.framework/Versions/3.12/Resources/Python.app/Contents/MacOS/Python (PID 76871) by user yohan. However, you would be able to open this database in read-only mode, e.g. by using the -readonly parameter in the CLI. See also https://duckdb.org/docs/stable/connect/concurrency
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/yohan/cours/M2 (Ynov)/ETL/Projet 2/venv/lib/python3.12/site-packages/dbt/cli/requires.py", line 182, in wrapper
+    result, success = func(*args, **kwargs)
+                      ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/yohan/cours/M2 (Ynov)/ETL/Projet 2/venv/lib/python3.12/site-packages/dbt/cli/requires.py", line 128, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/yohan/cours/M2 (Ynov)/ETL/Projet 2/venv/lib/python3.12/site-packages/dbt/cli/requires.py", line 276, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/yohan/cours/M2 (Ynov)/ETL/Projet 2/venv/lib/python3.12/site-packages/dbt/cli/requires.py", line 321, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/yohan/cours/M2 (Ynov)/ETL/Projet 2/venv/lib/python3.12/site-packages/dbt/cli/requires.py", line 391, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/yohan/cours/M2 (Ynov)/ETL/Projet 2/venv/lib/python3.12/site-packages/dbt/cli/requires.py", line 368, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/yohan/cours/M2 (Ynov)/ETL/Projet 2/venv/lib/python3.12/site-packages/dbt/cli/requires.py", line 408, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/yohan/cours/M2 (Ynov)/ETL/Projet 2/venv/lib/python3.12/site-packages/dbt/cli/main.py", line 593, in run
+    results = task.run()
+              ^^^^^^^^^^
+  File "/Users/yohan/cours/M2 (Ynov)/ETL/Projet 2/venv/lib/python3.12/site-packages/dbt/task/runnable.py", line 626, in run
+    result = self.execute_with_hooks(selected_uids)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/yohan/cours/M2 (Ynov)/ETL/Projet 2/venv/lib/python3.12/site-packages/dbt/task/runnable.py", line 559, in execute_with_hooks
+    before_run_status = self.before_run(adapter, selected_uids)
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/yohan/cours/M2 (Ynov)/ETL/Projet 2/venv/lib/python3.12/site-packages/dbt/task/run.py", line 1114, in before_run
+    self.create_schemas(adapter, required_schemas)
+  File "/Users/yohan/cours/M2 (Ynov)/ETL/Projet 2/venv/lib/python3.12/site-packages/dbt/task/runnable.py", line 734, in create_schemas
+    existing_schemas_lowered.update(ls_future.result())
+                                    ^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/concurrent/futures/_base.py", line 449, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/concurrent/futures/thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/yohan/cours/M2 (Ynov)/ETL/Projet 2/venv/lib/python3.12/site-packages/dbt_common/utils/executor.py", line 16, in connected
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/yohan/cours/M2 (Ynov)/ETL/Projet 2/venv/lib/python3.12/site-packages/dbt/task/runnable.py", line 709, in list_schemas
+    for s in adapter.list_schemas(database_quoted)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/yohan/cours/M2 (Ynov)/ETL/Projet 2/venv/lib/python3.12/site-packages/dbt/adapters/sql/impl.py", line 219, in list_schemas
+    results = self.execute_macro(LIST_SCHEMAS_MACRO_NAME, kwargs={"database": database})
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/yohan/cours/M2 (Ynov)/ETL/Projet 2/venv/lib/python3.12/site-packages/dbt/adapters/base/impl.py", line 1356, in execute_macro
+    with self.connections.exception_handler(f"macro {macro_name}"):
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/contextlib.py", line 158, in __exit__
+    self.gen.throw(value)
+  File "/Users/yohan/cours/M2 (Ynov)/ETL/Projet 2/venv/lib/python3.12/site-packages/dbt/adapters/duckdb/connections.py", line 102, in exception_handler
+    self.rollback_if_open()
+  File "/Users/yohan/cours/M2 (Ynov)/ETL/Projet 2/venv/lib/python3.12/site-packages/dbt/adapters/base/connections.py", line 125, in rollback_if_open
+    if conn is not None and conn.handle and conn.transaction_open:
+                            ^^^^^^^^^^^
+  File "/Users/yohan/cours/M2 (Ynov)/ETL/Projet 2/venv/lib/python3.12/site-packages/dbt/adapters/contracts/connection.py", line 96, in handle
+    self._handle.resolve(self)
+  File "/Users/yohan/cours/M2 (Ynov)/ETL/Projet 2/venv/lib/python3.12/site-packages/dbt/adapters/contracts/connection.py", line 120, in resolve
+    return self.opener(connection)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/yohan/cours/M2 (Ynov)/ETL/Projet 2/venv/lib/python3.12/site-packages/dbt/adapters/duckdb/connections.py", line 53, in open
+    connection.handle = cls._ENV.handle()
+                        ^^^^^^^^^^^^^^^^^
+  File "/Users/yohan/cours/M2 (Ynov)/ETL/Projet 2/venv/lib/python3.12/site-packages/dbt/adapters/duckdb/environments/local.py", line 75, in handle
+    self.conn = self.initialize_db(self.creds, self._plugins)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/yohan/cours/M2 (Ynov)/ETL/Projet 2/venv/lib/python3.12/site-packages/dbt/adapters/duckdb/environments/__init__.py", line 159, in initialize_db
+    conn = duckdb.connect(creds.path, read_only=False, config=config)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_duckdb.IOException: IO Error: Could not set lock on file "/Users/yohan/cours/M2 (Ynov)/ETL/Projet 2/data/prisoner_dilemma.duckdb": Conflicting lock is held in /Library/Frameworks/Python.framework/Versions/3.12/Resources/Python.app/Contents/MacOS/Python (PID 76871) by user yohan. However, you would be able to open this database in read-only mode, e.g. by using the -readonly parameter in the CLI. See also https://duckdb.org/docs/stable/connect/concurrency
+
+[0m13:57:05.783446 [debug] [MainThread]: Resource report: {"command_name": "run", "command_success": false, "command_wall_clock_time": 0.67575103, "process_in_blocks": "0", "process_kernel_time": 0.245258, "process_mem_max_rss": "146505728", "process_out_blocks": "0", "process_user_time": 0.984612}
+[0m13:57:05.783830 [debug] [MainThread]: Command `dbt run` failed at 13:57:05.783776 after 0.68 seconds
+[0m13:57:05.784041 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x108fae240>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1095d66c0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1095d43b0>]}
+[0m13:57:05.784229 [debug] [MainThread]: Flushing usage events
+[0m13:57:06.316861 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m13:57:39.516055 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x106ab0e00>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x107632120>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x107631df0>]}
+
+
+============================== 13:57:39.519363 | 2c0ff16d-8d0a-47bc-a669-710651e32b61 ==============================
+[0m13:57:39.519363 [info ] [MainThread]: Running with dbt=1.11.11
+[0m13:57:39.519719 [debug] [MainThread]: running dbt with arguments {'write_json': 'True', 'invocation_command': 'dbt run', 'warn_error': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'indirect_selection': 'eager', 'send_anonymous_usage_stats': 'True', 'use_experimental_parser': 'False', 'printer_width': '80', 'static_parser': 'True', 'partial_parse': 'True', 'log_cache_events': 'False', 'log_format': 'default', 'introspect': 'True', 'profiles_dir': '/Users/yohan/cours/M2 (Ynov)/ETL/Projet 2/dbt_project', 'use_colors': 'True', 'cache_selected_only': 'False', 'version_check': 'True', 'target_path': 'None', 'fail_fast': 'False', 'debug': 'False', 'log_path': '/Users/yohan/cours/M2 (Ynov)/ETL/Projet 2/dbt_project/logs', 'no_print': 'None', 'quiet': 'False', 'empty': 'False'}
+[0m13:57:39.732962 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '2c0ff16d-8d0a-47bc-a669-710651e32b61', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x104bbb6b0>]}
+[0m13:57:39.760405 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '2c0ff16d-8d0a-47bc-a669-710651e32b61', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10776c3e0>]}
+[0m13:57:39.761544 [info ] [MainThread]: Registered adapter: duckdb=1.10.1
+[0m13:57:39.828026 [debug] [MainThread]: checksum: 30a8cc8fdcbf66701b0944d4ccce3fa46dd04b61e5df68b9f16d57b2e0e3f0be, vars: {}, profile: , target: , version: 1.11.11
+[0m13:57:39.893372 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m13:57:39.893571 [debug] [MainThread]: Nothing changed, skipping partial parsing.
+[0m13:57:39.893695 [debug] [MainThread]: Partial parsing enabled, no changes found, skipping parsing
+[0m13:57:39.911210 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '2c0ff16d-8d0a-47bc-a669-710651e32b61', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10767b9b0>]}
+[0m13:57:39.950095 [debug] [MainThread]: Wrote artifact WritableManifest to /Users/yohan/cours/M2 (Ynov)/ETL/Projet 2/dbt_project/target/manifest.json
+[0m13:57:39.951479 [debug] [MainThread]: Wrote artifact SemanticManifest to /Users/yohan/cours/M2 (Ynov)/ETL/Projet 2/dbt_project/target/semantic_manifest.json
+[0m13:57:39.961174 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '2c0ff16d-8d0a-47bc-a669-710651e32b61', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x107a3adb0>]}
+[0m13:57:39.961392 [info ] [MainThread]: Found 8 models, 2 data tests, 485 macros
+[0m13:57:39.961555 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '2c0ff16d-8d0a-47bc-a669-710651e32b61', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x107cb0140>]}
+[0m13:57:39.962515 [info ] [MainThread]: 
+[0m13:57:39.962683 [info ] [MainThread]: Concurrency: 4 threads (target='dev')
+[0m13:57:39.962810 [info ] [MainThread]: 
+[0m13:57:39.963032 [debug] [MainThread]: Acquiring new duckdb connection 'master'
+[0m13:57:39.965421 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_prisoner_dilemma'
+[0m13:57:39.965669 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_prisoner_dilemma'
+[0m13:57:39.972200 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_prisoner_dilemma'
+[0m13:57:39.999582 [debug] [ThreadPool]: Using duckdb connection "list_prisoner_dilemma"
+[0m13:57:39.999795 [debug] [ThreadPool]: Using duckdb connection "list_prisoner_dilemma"
+[0m13:57:39.999982 [debug] [ThreadPool]: Using duckdb connection "list_prisoner_dilemma"
+[0m13:57:40.000155 [debug] [ThreadPool]: On list_prisoner_dilemma: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "prisoner_dilemma", "target_name": "dev", "connection_name": "list_prisoner_dilemma"} */
+
+    
+    select schema_name
+    from system.information_schema.schemata
+    
+    where lower(catalog_name) = '"prisoner_dilemma"'
+    
+  
+  
+[0m13:57:40.000325 [debug] [ThreadPool]: On list_prisoner_dilemma: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "prisoner_dilemma", "target_name": "dev", "connection_name": "list_prisoner_dilemma"} */
+
+    
+    select schema_name
+    from system.information_schema.schemata
+    
+    where lower(catalog_name) = '"prisoner_dilemma"'
+    
+  
+  
+[0m13:57:40.000474 [debug] [ThreadPool]: On list_prisoner_dilemma: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "prisoner_dilemma", "target_name": "dev", "connection_name": "list_prisoner_dilemma"} */
+
+    
+    select schema_name
+    from system.information_schema.schemata
+    
+    where lower(catalog_name) = '"prisoner_dilemma"'
+    
+  
+  
+[0m13:57:40.000627 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m13:57:40.000750 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m13:57:40.000865 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m13:57:40.020447 [debug] [ThreadPool]: SQL status: OK in 0.020 seconds
+[0m13:57:40.020641 [debug] [ThreadPool]: SQL status: OK in 0.020 seconds
+[0m13:57:40.020839 [debug] [ThreadPool]: SQL status: OK in 0.020 seconds
+[0m13:57:40.021578 [debug] [ThreadPool]: On list_prisoner_dilemma: Close
+[0m13:57:40.022111 [debug] [ThreadPool]: On list_prisoner_dilemma: Close
+[0m13:57:40.022636 [debug] [ThreadPool]: On list_prisoner_dilemma: Close
+[0m13:57:40.023104 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_prisoner_dilemma, now create_prisoner_dilemma_main_silver)
+[0m13:57:40.023266 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_prisoner_dilemma, now create_prisoner_dilemma_main_bronze)
+[0m13:57:40.023421 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_prisoner_dilemma, now create_prisoner_dilemma_main_gold)
+[0m13:57:40.023638 [debug] [ThreadPool]: Creating schema "database: "prisoner_dilemma"
+schema: "main_silver"
+"
+[0m13:57:40.023821 [debug] [ThreadPool]: Creating schema "database: "prisoner_dilemma"
+schema: "main_bronze"
+"
+[0m13:57:40.023992 [debug] [ThreadPool]: Creating schema "database: "prisoner_dilemma"
+schema: "main_gold"
+"
+[0m13:57:40.027210 [debug] [ThreadPool]: Using duckdb connection "create_prisoner_dilemma_main_silver"
+[0m13:57:40.028213 [debug] [ThreadPool]: Using duckdb connection "create_prisoner_dilemma_main_bronze"
+[0m13:57:40.029270 [debug] [ThreadPool]: Using duckdb connection "create_prisoner_dilemma_main_gold"
+[0m13:57:40.029453 [debug] [ThreadPool]: On create_prisoner_dilemma_main_silver: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "prisoner_dilemma", "target_name": "dev", "connection_name": "create_prisoner_dilemma_main_silver"} */
+
+    
+        select type from duckdb_databases()
+        where lower(database_name)='prisoner_dilemma'
+        and type='sqlite'
+    
+  
+[0m13:57:40.029625 [debug] [ThreadPool]: On create_prisoner_dilemma_main_bronze: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "prisoner_dilemma", "target_name": "dev", "connection_name": "create_prisoner_dilemma_main_bronze"} */
+
+    
+        select type from duckdb_databases()
+        where lower(database_name)='prisoner_dilemma'
+        and type='sqlite'
+    
+  
+[0m13:57:40.029787 [debug] [ThreadPool]: On create_prisoner_dilemma_main_gold: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "prisoner_dilemma", "target_name": "dev", "connection_name": "create_prisoner_dilemma_main_gold"} */
+
+    
+        select type from duckdb_databases()
+        where lower(database_name)='prisoner_dilemma'
+        and type='sqlite'
+    
+  
+[0m13:57:40.029921 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m13:57:40.030053 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m13:57:40.030174 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m13:57:40.030828 [debug] [ThreadPool]: SQL status: OK in 0.001 seconds
+[0m13:57:40.030992 [debug] [ThreadPool]: SQL status: OK in 0.001 seconds
+[0m13:57:40.031106 [debug] [ThreadPool]: SQL status: OK in 0.001 seconds
+[0m13:57:40.032023 [debug] [ThreadPool]: Using duckdb connection "create_prisoner_dilemma_main_bronze"
+[0m13:57:40.032557 [debug] [ThreadPool]: Using duckdb connection "create_prisoner_dilemma_main_silver"
+[0m13:57:40.033107 [debug] [ThreadPool]: Using duckdb connection "create_prisoner_dilemma_main_gold"
+[0m13:57:40.033261 [debug] [ThreadPool]: On create_prisoner_dilemma_main_bronze: BEGIN
+[0m13:57:40.033401 [debug] [ThreadPool]: On create_prisoner_dilemma_main_silver: BEGIN
+[0m13:57:40.033556 [debug] [ThreadPool]: On create_prisoner_dilemma_main_gold: BEGIN
+[0m13:57:40.033823 [debug] [ThreadPool]: SQL status: OK in 0.000 seconds
+[0m13:57:40.033963 [debug] [ThreadPool]: SQL status: OK in 0.000 seconds
+[0m13:57:40.034084 [debug] [ThreadPool]: SQL status: OK in 0.000 seconds
+[0m13:57:40.034238 [debug] [ThreadPool]: Using duckdb connection "create_prisoner_dilemma_main_bronze"
+[0m13:57:40.034372 [debug] [ThreadPool]: Using duckdb connection "create_prisoner_dilemma_main_gold"
+[0m13:57:40.034500 [debug] [ThreadPool]: Using duckdb connection "create_prisoner_dilemma_main_silver"
+[0m13:57:40.034630 [debug] [ThreadPool]: On create_prisoner_dilemma_main_bronze: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "prisoner_dilemma", "target_name": "dev", "connection_name": "create_prisoner_dilemma_main_bronze"} */
+
+    
+    
+        create schema if not exists "prisoner_dilemma"."main_bronze"
+    
+[0m13:57:40.034771 [debug] [ThreadPool]: On create_prisoner_dilemma_main_gold: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "prisoner_dilemma", "target_name": "dev", "connection_name": "create_prisoner_dilemma_main_gold"} */
+
+    
+    
+        create schema if not exists "prisoner_dilemma"."main_gold"
+    
+[0m13:57:40.034909 [debug] [ThreadPool]: On create_prisoner_dilemma_main_silver: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "prisoner_dilemma", "target_name": "dev", "connection_name": "create_prisoner_dilemma_main_silver"} */
+
+    
+    
+        create schema if not exists "prisoner_dilemma"."main_silver"
+    
+[0m13:57:40.035512 [debug] [ThreadPool]: SQL status: OK in 0.000 seconds
+[0m13:57:40.035621 [debug] [ThreadPool]: SQL status: OK in 0.001 seconds
+[0m13:57:40.035725 [debug] [ThreadPool]: SQL status: OK in 0.001 seconds
+[0m13:57:40.036122 [debug] [ThreadPool]: On create_prisoner_dilemma_main_gold: COMMIT
+[0m13:57:40.036517 [debug] [ThreadPool]: On create_prisoner_dilemma_main_bronze: COMMIT
+[0m13:57:40.036918 [debug] [ThreadPool]: On create_prisoner_dilemma_main_silver: COMMIT
+[0m13:57:40.037048 [debug] [ThreadPool]: Using duckdb connection "create_prisoner_dilemma_main_gold"
+[0m13:57:40.037177 [debug] [ThreadPool]: Using duckdb connection "create_prisoner_dilemma_main_bronze"
+[0m13:57:40.037295 [debug] [ThreadPool]: Using duckdb connection "create_prisoner_dilemma_main_silver"
+[0m13:57:40.037424 [debug] [ThreadPool]: On create_prisoner_dilemma_main_gold: COMMIT
+[0m13:57:40.037541 [debug] [ThreadPool]: On create_prisoner_dilemma_main_bronze: COMMIT
+[0m13:57:40.037661 [debug] [ThreadPool]: On create_prisoner_dilemma_main_silver: COMMIT
+[0m13:57:40.037892 [debug] [ThreadPool]: SQL status: OK in 0.000 seconds
+[0m13:57:40.038012 [debug] [ThreadPool]: SQL status: OK in 0.000 seconds
+[0m13:57:40.038128 [debug] [ThreadPool]: SQL status: OK in 0.000 seconds
+[0m13:57:40.038239 [debug] [ThreadPool]: On create_prisoner_dilemma_main_gold: Close
+[0m13:57:40.038363 [debug] [ThreadPool]: On create_prisoner_dilemma_main_silver: Close
+[0m13:57:40.038482 [debug] [ThreadPool]: On create_prisoner_dilemma_main_bronze: Close
+[0m13:57:40.039371 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly create_prisoner_dilemma_main_bronze, now list_prisoner_dilemma_main_silver)
+[0m13:57:40.039586 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly create_prisoner_dilemma_main_silver, now list_prisoner_dilemma_main_bronze)
+[0m13:57:40.039780 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly create_prisoner_dilemma_main_gold, now list_prisoner_dilemma_main_gold)
+[0m13:57:40.042461 [debug] [ThreadPool]: Using duckdb connection "list_prisoner_dilemma_main_silver"
+[0m13:57:40.043341 [debug] [ThreadPool]: Using duckdb connection "list_prisoner_dilemma_main_bronze"
+[0m13:57:40.044234 [debug] [ThreadPool]: Using duckdb connection "list_prisoner_dilemma_main_gold"
+[0m13:57:40.044379 [debug] [ThreadPool]: On list_prisoner_dilemma_main_silver: BEGIN
+[0m13:57:40.044516 [debug] [ThreadPool]: On list_prisoner_dilemma_main_bronze: BEGIN
+[0m13:57:40.044640 [debug] [ThreadPool]: On list_prisoner_dilemma_main_gold: BEGIN
+[0m13:57:40.044768 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m13:57:40.044897 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m13:57:40.045017 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m13:57:40.045261 [debug] [ThreadPool]: SQL status: OK in 0.000 seconds
+[0m13:57:40.045417 [debug] [ThreadPool]: Using duckdb connection "list_prisoner_dilemma_main_silver"
+[0m13:57:40.045523 [debug] [ThreadPool]: SQL status: OK in 0.001 seconds
+[0m13:57:40.045639 [debug] [ThreadPool]: SQL status: OK in 0.001 seconds
+[0m13:57:40.045760 [debug] [ThreadPool]: On list_prisoner_dilemma_main_silver: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "prisoner_dilemma", "target_name": "dev", "connection_name": "list_prisoner_dilemma_main_silver"} */
+select
+      'prisoner_dilemma' as database,
+      table_name as name,
+      table_schema as schema,
+      CASE table_type
+        WHEN 'BASE TABLE' THEN 'table'
+        WHEN 'VIEW' THEN 'view'
+        WHEN 'LOCAL TEMPORARY' THEN 'table'
+        END as type
+    from system.information_schema.tables
+    where lower(table_schema) = 'main_silver'
+    and lower(table_catalog) = 'prisoner_dilemma'
+  
+[0m13:57:40.045896 [debug] [ThreadPool]: Using duckdb connection "list_prisoner_dilemma_main_bronze"
+[0m13:57:40.046014 [debug] [ThreadPool]: Using duckdb connection "list_prisoner_dilemma_main_gold"
+[0m13:57:40.046213 [debug] [ThreadPool]: On list_prisoner_dilemma_main_bronze: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "prisoner_dilemma", "target_name": "dev", "connection_name": "list_prisoner_dilemma_main_bronze"} */
+select
+      'prisoner_dilemma' as database,
+      table_name as name,
+      table_schema as schema,
+      CASE table_type
+        WHEN 'BASE TABLE' THEN 'table'
+        WHEN 'VIEW' THEN 'view'
+        WHEN 'LOCAL TEMPORARY' THEN 'table'
+        END as type
+    from system.information_schema.tables
+    where lower(table_schema) = 'main_bronze'
+    and lower(table_catalog) = 'prisoner_dilemma'
+  
+[0m13:57:40.046375 [debug] [ThreadPool]: On list_prisoner_dilemma_main_gold: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "prisoner_dilemma", "target_name": "dev", "connection_name": "list_prisoner_dilemma_main_gold"} */
+select
+      'prisoner_dilemma' as database,
+      table_name as name,
+      table_schema as schema,
+      CASE table_type
+        WHEN 'BASE TABLE' THEN 'table'
+        WHEN 'VIEW' THEN 'view'
+        WHEN 'LOCAL TEMPORARY' THEN 'table'
+        END as type
+    from system.information_schema.tables
+    where lower(table_schema) = 'main_gold'
+    and lower(table_catalog) = 'prisoner_dilemma'
+  
+[0m13:57:40.048965 [debug] [ThreadPool]: SQL status: OK in 0.002 seconds
+[0m13:57:40.049131 [debug] [ThreadPool]: SQL status: OK in 0.003 seconds
+[0m13:57:40.049272 [debug] [ThreadPool]: SQL status: OK in 0.003 seconds
+[0m13:57:40.050162 [debug] [ThreadPool]: On list_prisoner_dilemma_main_silver: ROLLBACK
+[0m13:57:40.050642 [debug] [ThreadPool]: On list_prisoner_dilemma_main_bronze: ROLLBACK
+[0m13:57:40.051138 [debug] [ThreadPool]: On list_prisoner_dilemma_main_gold: ROLLBACK
+[0m13:57:40.052111 [debug] [ThreadPool]: Failed to rollback 'list_prisoner_dilemma_main_gold'
+[0m13:57:40.052535 [debug] [ThreadPool]: Failed to rollback 'list_prisoner_dilemma_main_silver'
+[0m13:57:40.052979 [debug] [ThreadPool]: Failed to rollback 'list_prisoner_dilemma_main_bronze'
+[0m13:57:40.053104 [debug] [ThreadPool]: On list_prisoner_dilemma_main_gold: Close
+[0m13:57:40.053231 [debug] [ThreadPool]: On list_prisoner_dilemma_main_silver: Close
+[0m13:57:40.053360 [debug] [ThreadPool]: On list_prisoner_dilemma_main_bronze: Close
+[0m13:57:40.054406 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '2c0ff16d-8d0a-47bc-a669-710651e32b61', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10765c200>]}
+[0m13:57:40.054622 [debug] [MainThread]: Using duckdb connection "master"
+[0m13:57:40.054739 [debug] [MainThread]: On master: BEGIN
+[0m13:57:40.054844 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m13:57:40.055066 [debug] [MainThread]: SQL status: OK in 0.000 seconds
+[0m13:57:40.055182 [debug] [MainThread]: On master: COMMIT
+[0m13:57:40.055294 [debug] [MainThread]: Using duckdb connection "master"
+[0m13:57:40.055439 [debug] [MainThread]: On master: COMMIT
+[0m13:57:40.055644 [debug] [MainThread]: SQL status: OK in 0.000 seconds
+[0m13:57:40.055764 [debug] [MainThread]: On master: Close
+[0m13:57:40.057170 [debug] [Thread-1 (]: Began running node model.prisoner_dilemma.raw_turns
+[0m13:57:40.057392 [info ] [Thread-1 (]: 1 of 8 START sql view model main_bronze.raw_turns .............................. [RUN]
+[0m13:57:40.057709 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly list_prisoner_dilemma_main_silver, now model.prisoner_dilemma.raw_turns)
+[0m13:57:40.057867 [debug] [Thread-1 (]: Began compiling node model.prisoner_dilemma.raw_turns
+[0m13:57:40.061792 [debug] [Thread-1 (]: Writing injected SQL for node "model.prisoner_dilemma.raw_turns"
+[0m13:57:40.062321 [debug] [Thread-1 (]: Began executing node model.prisoner_dilemma.raw_turns
+[0m13:57:40.077246 [debug] [Thread-1 (]: Writing runtime sql for node "model.prisoner_dilemma.raw_turns"
+[0m13:57:40.077853 [debug] [Thread-1 (]: Using duckdb connection "model.prisoner_dilemma.raw_turns"
+[0m13:57:40.078025 [debug] [Thread-1 (]: On model.prisoner_dilemma.raw_turns: BEGIN
+[0m13:57:40.078174 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m13:57:40.078477 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m13:57:40.078622 [debug] [Thread-1 (]: Using duckdb connection "model.prisoner_dilemma.raw_turns"
+[0m13:57:40.078792 [debug] [Thread-1 (]: On model.prisoner_dilemma.raw_turns: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "prisoner_dilemma", "target_name": "dev", "node_id": "model.prisoner_dilemma.raw_turns"} */
+
+  
+  create view "prisoner_dilemma"."main_bronze"."raw_turns__dbt_tmp" as (
+    -- models/bronze/raw_turns.sql
+-- Couche Bronze : lit directement les fichiers Parquet générés par simulate.py
+-- DuckDB supporte le glob sur les Parquet → un seul modèle couvre tous les runs
+
+
+
+SELECT
+    run_id,
+    match_id,
+    round,
+    strategy_a,
+    strategy_b,
+    move_a,
+    move_b,
+    score_a,
+    score_b,
+    cumulative_score_a,
+    cumulative_score_b,
+    justification_a,
+    justification_b
+FROM read_parquet(
+    '../data/bronze/runs/*/turns.parquet',
+    union_by_name = true
+)
+  );
+
+[0m13:57:40.081843 [debug] [Thread-1 (]: SQL status: OK in 0.003 seconds
+[0m13:57:40.113200 [debug] [Thread-1 (]: Using duckdb connection "model.prisoner_dilemma.raw_turns"
+[0m13:57:40.113472 [debug] [Thread-1 (]: On model.prisoner_dilemma.raw_turns: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "prisoner_dilemma", "target_name": "dev", "node_id": "model.prisoner_dilemma.raw_turns"} */
+alter view "prisoner_dilemma"."main_bronze"."raw_turns" rename to "raw_turns__dbt_backup"
+[0m13:57:40.114532 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m13:57:40.115960 [debug] [Thread-1 (]: Using duckdb connection "model.prisoner_dilemma.raw_turns"
+[0m13:57:40.116124 [debug] [Thread-1 (]: On model.prisoner_dilemma.raw_turns: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "prisoner_dilemma", "target_name": "dev", "node_id": "model.prisoner_dilemma.raw_turns"} */
+alter view "prisoner_dilemma"."main_bronze"."raw_turns__dbt_tmp" rename to "raw_turns"
+[0m13:57:40.116455 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m13:57:40.123114 [debug] [Thread-1 (]: On model.prisoner_dilemma.raw_turns: COMMIT
+[0m13:57:40.123301 [debug] [Thread-1 (]: Using duckdb connection "model.prisoner_dilemma.raw_turns"
+[0m13:57:40.123448 [debug] [Thread-1 (]: On model.prisoner_dilemma.raw_turns: COMMIT
+[0m13:57:40.124298 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m13:57:40.126897 [debug] [Thread-1 (]: Using duckdb connection "model.prisoner_dilemma.raw_turns"
+[0m13:57:40.127097 [debug] [Thread-1 (]: On model.prisoner_dilemma.raw_turns: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "prisoner_dilemma", "target_name": "dev", "node_id": "model.prisoner_dilemma.raw_turns"} */
+
+      drop view if exists "prisoner_dilemma"."main_bronze"."raw_turns__dbt_backup" cascade
+    
+[0m13:57:40.127531 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m13:57:40.128733 [debug] [Thread-1 (]: On model.prisoner_dilemma.raw_turns: Close
+[0m13:57:40.130190 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '2c0ff16d-8d0a-47bc-a669-710651e32b61', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1080cff20>]}
+[0m13:57:40.130493 [info ] [Thread-1 (]: 1 of 8 OK created sql view model main_bronze.raw_turns ......................... [[32mOK[0m in 0.07s]
+[0m13:57:40.130756 [debug] [Thread-1 (]: Finished running node model.prisoner_dilemma.raw_turns
+[0m13:57:40.131095 [debug] [Thread-3 (]: Began running node model.prisoner_dilemma.stg_turns
+[0m13:57:40.131387 [info ] [Thread-3 (]: 2 of 8 START sql table model main_silver.stg_turns ............................. [RUN]
+[0m13:57:40.131613 [debug] [Thread-3 (]: Re-using an available connection from the pool (formerly list_prisoner_dilemma_main_gold, now model.prisoner_dilemma.stg_turns)
+[0m13:57:40.131775 [debug] [Thread-3 (]: Began compiling node model.prisoner_dilemma.stg_turns
+[0m13:57:40.133444 [debug] [Thread-3 (]: Writing injected SQL for node "model.prisoner_dilemma.stg_turns"
+[0m13:57:40.133767 [debug] [Thread-3 (]: Began executing node model.prisoner_dilemma.stg_turns
+[0m13:57:40.142891 [debug] [Thread-3 (]: Writing runtime sql for node "model.prisoner_dilemma.stg_turns"
+[0m13:57:40.145730 [debug] [Thread-3 (]: Using duckdb connection "model.prisoner_dilemma.stg_turns"
+[0m13:57:40.145919 [debug] [Thread-3 (]: On model.prisoner_dilemma.stg_turns: BEGIN
+[0m13:57:40.146116 [debug] [Thread-3 (]: Opening a new connection, currently in state closed
+[0m13:57:40.146487 [debug] [Thread-3 (]: SQL status: OK in 0.000 seconds
+[0m13:57:40.146778 [debug] [Thread-3 (]: Using duckdb connection "model.prisoner_dilemma.stg_turns"
+[0m13:57:40.146997 [debug] [Thread-3 (]: On model.prisoner_dilemma.stg_turns: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "prisoner_dilemma", "target_name": "dev", "node_id": "model.prisoner_dilemma.stg_turns"} */
+
+  
+    
+    
+
+    create  table
+      "prisoner_dilemma"."main_silver"."stg_turns__dbt_tmp"
+  
+    as (
+      -- models/silver/stg_turns.sql
+-- Couche Silver : nettoyage, typage strict, colonnes dérivées par tour
+
+
+
+WITH source AS (
+    SELECT * FROM "prisoner_dilemma"."main_bronze"."raw_turns"
+),
+
+cleaned AS (
+    SELECT
+        run_id,
+        match_id,
+        round,
+
+        -- Nettoyage des noms de stratégies
+        TRIM(LOWER(strategy_a))                     AS strategy_a,
+        TRIM(LOWER(strategy_b))                     AS strategy_b,
+
+        -- Normalisation des coups (C/D en majuscule)
+        UPPER(TRIM(move_a))                         AS move_a,
+        UPPER(TRIM(move_b))                         AS move_b,
+
+        score_a,
+        score_b,
+        cumulative_score_a,
+        cumulative_score_b,
+        justification_a,
+        justification_b
+
+    FROM source
+    WHERE
+        -- Filtrage des lignes invalides
+        move_a IN ('C', 'D')
+        AND move_b IN ('C', 'D')
+        AND round >= 1
+        AND score_a >= 0
+        AND score_b >= 0
+),
+
+enriched AS (
+    SELECT
+        *,
+
+        -- ── Indicateurs de coopération ──────────────────────────────────
+        (move_a = 'C')::INTEGER                     AS cooperated_a,
+        (move_b = 'C')::INTEGER                     AS cooperated_b,
+
+        -- Outcome du tour : CC / CD / DC / DD
+        move_a || move_b                            AS outcome,
+
+        -- Trahison mutuelle
+        (move_a = 'D' AND move_b = 'D')::INTEGER   AS mutual_defection,
+
+        -- Coopération mutuelle
+        (move_a = 'C' AND move_b = 'C')::INTEGER   AS mutual_cooperation,
+
+        -- Exploitation (A trahit, B coopère)
+        (move_a = 'D' AND move_b = 'C')::INTEGER   AS a_exploits_b,
+        (move_a = 'C' AND move_b = 'D')::INTEGER   AS b_exploits_a,
+
+        -- ── Fenêtres temporelles pour behavioral_drift ─────────────────
+        -- Tranche de 100 tours : 1-100, 101-200, etc.
+        CEIL(round / 100.0)::INTEGER                AS round_bucket_100,
+
+        -- ── Indicateur is_ollama ────────────────────────────────────────
+        (strategy_a LIKE 'ollama%')::INTEGER        AS is_ollama_a,
+        (strategy_b LIKE 'ollama%')::INTEGER        AS is_ollama_b
+
+    FROM cleaned
+)
+
+SELECT * FROM enriched
+    );
+  
+  
+[0m13:57:40.162607 [debug] [Thread-3 (]: SQL status: OK in 0.015 seconds
+[0m13:57:40.165609 [debug] [Thread-3 (]: Using duckdb connection "model.prisoner_dilemma.stg_turns"
+[0m13:57:40.165924 [debug] [Thread-3 (]: On model.prisoner_dilemma.stg_turns: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "prisoner_dilemma", "target_name": "dev", "node_id": "model.prisoner_dilemma.stg_turns"} */
+
+    SELECT index_name
+    FROM duckdb_indexes()
+    WHERE schema_name = 'main_silver'
+      AND table_name = 'stg_turns'
+  
+[0m13:57:40.166457 [debug] [Thread-3 (]: SQL status: OK in 0.000 seconds
+[0m13:57:40.167079 [debug] [Thread-3 (]: Using duckdb connection "model.prisoner_dilemma.stg_turns"
+[0m13:57:40.167254 [debug] [Thread-3 (]: On model.prisoner_dilemma.stg_turns: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "prisoner_dilemma", "target_name": "dev", "node_id": "model.prisoner_dilemma.stg_turns"} */
+
+    SELECT COUNT(*) as remaining_indexes
+    FROM duckdb_indexes()
+    WHERE schema_name = 'main_silver'
+      AND table_name = 'stg_turns'
+  
+[0m13:57:40.168021 [debug] [Thread-3 (]: SQL status: OK in 0.001 seconds
+[0m13:57:40.169669 [debug] [Thread-3 (]: Using duckdb connection "model.prisoner_dilemma.stg_turns"
+[0m13:57:40.169839 [debug] [Thread-3 (]: On model.prisoner_dilemma.stg_turns: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "prisoner_dilemma", "target_name": "dev", "node_id": "model.prisoner_dilemma.stg_turns"} */
+alter table "prisoner_dilemma"."main_silver"."stg_turns" rename to "stg_turns__dbt_backup"
+[0m13:57:40.170183 [debug] [Thread-3 (]: SQL status: OK in 0.000 seconds
+[0m13:57:40.171584 [debug] [Thread-3 (]: Using duckdb connection "model.prisoner_dilemma.stg_turns"
+[0m13:57:40.173209 [debug] [Thread-3 (]: On model.prisoner_dilemma.stg_turns: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "prisoner_dilemma", "target_name": "dev", "node_id": "model.prisoner_dilemma.stg_turns"} */
+alter table "prisoner_dilemma"."main_silver"."stg_turns__dbt_tmp" rename to "stg_turns"
+[0m13:57:40.173519 [debug] [Thread-3 (]: SQL status: OK in 0.000 seconds
+[0m13:57:40.175881 [debug] [Thread-3 (]: On model.prisoner_dilemma.stg_turns: COMMIT
+[0m13:57:40.177288 [debug] [Thread-3 (]: Using duckdb connection "model.prisoner_dilemma.stg_turns"
+[0m13:57:40.177549 [debug] [Thread-3 (]: On model.prisoner_dilemma.stg_turns: COMMIT
+[0m13:57:40.178881 [debug] [Thread-3 (]: SQL status: OK in 0.001 seconds
+[0m13:57:40.180096 [debug] [Thread-3 (]: Using duckdb connection "model.prisoner_dilemma.stg_turns"
+[0m13:57:40.180271 [debug] [Thread-3 (]: On model.prisoner_dilemma.stg_turns: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "prisoner_dilemma", "target_name": "dev", "node_id": "model.prisoner_dilemma.stg_turns"} */
+
+      drop table if exists "prisoner_dilemma"."main_silver"."stg_turns__dbt_backup" cascade
+    
+[0m13:57:40.180975 [debug] [Thread-3 (]: SQL status: OK in 0.001 seconds
+[0m13:57:40.181620 [debug] [Thread-3 (]: On model.prisoner_dilemma.stg_turns: Close
+[0m13:57:40.183385 [debug] [Thread-3 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '2c0ff16d-8d0a-47bc-a669-710651e32b61', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1080787a0>]}
+[0m13:57:40.184051 [info ] [Thread-3 (]: 2 of 8 OK created sql table model main_silver.stg_turns ........................ [[32mOK[0m in 0.05s]
+[0m13:57:40.186252 [debug] [Thread-3 (]: Finished running node model.prisoner_dilemma.stg_turns
+[0m13:57:40.186740 [debug] [Thread-2 (]: Began running node model.prisoner_dilemma.int_behavior
+[0m13:57:40.186897 [debug] [Thread-1 (]: Began running node model.prisoner_dilemma.stg_matches
+[0m13:57:40.187190 [info ] [Thread-2 (]: 3 of 8 START sql table model main_silver.int_behavior .......................... [RUN]
+[0m13:57:40.187406 [info ] [Thread-1 (]: 4 of 8 START sql table model main_silver.stg_matches ........................... [RUN]
+[0m13:57:40.187602 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly list_prisoner_dilemma_main_bronze, now model.prisoner_dilemma.int_behavior)
+[0m13:57:40.187774 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.prisoner_dilemma.raw_turns, now model.prisoner_dilemma.stg_matches)
+[0m13:57:40.187932 [debug] [Thread-2 (]: Began compiling node model.prisoner_dilemma.int_behavior
+[0m13:57:40.188079 [debug] [Thread-1 (]: Began compiling node model.prisoner_dilemma.stg_matches
+[0m13:57:40.189701 [debug] [Thread-2 (]: Writing injected SQL for node "model.prisoner_dilemma.int_behavior"
+[0m13:57:40.192118 [debug] [Thread-1 (]: Writing injected SQL for node "model.prisoner_dilemma.stg_matches"
+[0m13:57:40.192531 [debug] [Thread-2 (]: Began executing node model.prisoner_dilemma.int_behavior
+[0m13:57:40.192682 [debug] [Thread-1 (]: Began executing node model.prisoner_dilemma.stg_matches
+[0m13:57:40.194107 [debug] [Thread-2 (]: Writing runtime sql for node "model.prisoner_dilemma.int_behavior"
+[0m13:57:40.195475 [debug] [Thread-1 (]: Writing runtime sql for node "model.prisoner_dilemma.stg_matches"
+[0m13:57:40.195988 [debug] [Thread-2 (]: Using duckdb connection "model.prisoner_dilemma.int_behavior"
+[0m13:57:40.196166 [debug] [Thread-2 (]: On model.prisoner_dilemma.int_behavior: BEGIN
+[0m13:57:40.196329 [debug] [Thread-1 (]: Using duckdb connection "model.prisoner_dilemma.stg_matches"
+[0m13:57:40.196485 [debug] [Thread-2 (]: Opening a new connection, currently in state closed
+[0m13:57:40.196637 [debug] [Thread-1 (]: On model.prisoner_dilemma.stg_matches: BEGIN
+[0m13:57:40.196996 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m13:57:40.197205 [debug] [Thread-2 (]: SQL status: OK in 0.001 seconds
+[0m13:57:40.197380 [debug] [Thread-2 (]: Using duckdb connection "model.prisoner_dilemma.int_behavior"
+[0m13:57:40.197669 [debug] [Thread-2 (]: On model.prisoner_dilemma.int_behavior: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "prisoner_dilemma", "target_name": "dev", "node_id": "model.prisoner_dilemma.int_behavior"} */
+
+  
+    
+    
+
+    create  table
+      "prisoner_dilemma"."main_silver"."int_behavior__dbt_tmp"
+  
+    as (
+      -- models/silver/int_behavior.sql
+-- Indicateurs comportementaux enrichis : forgiveness, revenge, memory window
+
+
+
+WITH turns AS (
+    SELECT * FROM "prisoner_dilemma"."main_silver"."stg_turns"
+),
+
+-- ── Détection du pardon (forgiveness) ─────────────────────────────────────
+-- Un "pardon" se produit quand :
+--   tour t-1 : l'adversaire a trahi (move_b = 'D')
+--   tour t   : moi je coopère quand même (move_a = 'C')
+
+forgiveness_events AS (
+    SELECT
+        t.run_id,
+        t.match_id,
+        t.round,
+        t.strategy_a,
+        t.strategy_b,
+        t.move_a,
+        t.move_b,
+        t.cooperated_a,
+        t.cooperated_b,
+        t.outcome,
+        t.mutual_cooperation,
+        t.mutual_defection,
+        t.a_exploits_b,
+        t.b_exploits_a,
+        t.round_bucket_100,
+        t.is_ollama_a,
+        t.is_ollama_b,
+        t.score_a,
+        t.score_b,
+        t.cumulative_score_a,
+        t.cumulative_score_b,
+        t.justification_a,
+        t.justification_b,
+
+        -- Coup précédent de l'adversaire
+        LAG(t.move_b, 1) OVER (
+            PARTITION BY t.match_id ORDER BY t.round
+        ) AS prev_move_b,
+
+        LAG(t.move_a, 1) OVER (
+            PARTITION BY t.match_id ORDER BY t.round
+        ) AS prev_move_a,
+
+        -- Pardon de A envers B : B avait trahi, A coopère
+        CASE
+            WHEN LAG(t.move_b, 1) OVER (PARTITION BY t.match_id ORDER BY t.round) = 'D'
+                AND t.move_a = 'C'
+            THEN 1 ELSE 0
+        END AS a_forgives,
+
+        -- Pardon de B envers A
+        CASE
+            WHEN LAG(t.move_a, 1) OVER (PARTITION BY t.match_id ORDER BY t.round) = 'D'
+                AND t.move_b = 'C'
+            THEN 1 ELSE 0
+        END AS b_forgives,
+
+        -- Représailles de A : A avait coopéré, B a trahi, A trahit maintenant
+        CASE
+            WHEN LAG(t.move_b, 1) OVER (PARTITION BY t.match_id ORDER BY t.round) = 'D'
+                AND t.move_a = 'D'
+            THEN 1 ELSE 0
+        END AS a_retaliates,
+
+        -- Représailles de B
+        CASE
+            WHEN LAG(t.move_a, 1) OVER (PARTITION BY t.match_id ORDER BY t.round) = 'D'
+                AND t.move_b = 'D'
+            THEN 1 ELSE 0
+        END AS b_retaliates,
+
+        -- Taux de coopération glissant sur les 50 derniers tours (côté A)
+        AVG(t.cooperated_a::FLOAT) OVER (
+            PARTITION BY t.match_id
+            ORDER BY t.round
+            ROWS BETWEEN 49 PRECEDING AND CURRENT ROW
+        ) AS rolling_coop_rate_a,
+
+        -- Taux de coopération glissant côté B
+        AVG(t.cooperated_b::FLOAT) OVER (
+            PARTITION BY t.match_id
+            ORDER BY t.round
+            ROWS BETWEEN 49 PRECEDING AND CURRENT ROW
+        ) AS rolling_coop_rate_b
+
+    FROM turns t
+)
+
+SELECT * FROM forgiveness_events
+    );
+  
+  
+[0m13:57:40.197912 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m13:57:40.198286 [debug] [Thread-1 (]: Using duckdb connection "model.prisoner_dilemma.stg_matches"
+[0m13:57:40.198522 [debug] [Thread-1 (]: On model.prisoner_dilemma.stg_matches: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "prisoner_dilemma", "target_name": "dev", "node_id": "model.prisoner_dilemma.stg_matches"} */
+
+  
+    
+    
+
+    create  table
+      "prisoner_dilemma"."main_silver"."stg_matches__dbt_tmp"
+  
+    as (
+      -- models/silver/stg_matches.sql
+-- Agrégats par match (une ligne = une confrontation complète entre deux stratégies)
+
+
+
+WITH turns AS (
+    SELECT * FROM "prisoner_dilemma"."main_silver"."stg_turns"
+),
+
+match_stats AS (
+    SELECT
+        run_id,
+        match_id,
+        strategy_a,
+        strategy_b,
+
+        COUNT(*)                                        AS n_rounds,
+
+        -- ── Scores finaux ──────────────────────────────────────────────
+        MAX(cumulative_score_a)                         AS total_score_a,
+        MAX(cumulative_score_b)                         AS total_score_b,
+        AVG(score_a)                                    AS avg_score_a,
+        AVG(score_b)                                    AS avg_score_b,
+
+        -- ── Taux de coopération ────────────────────────────────────────
+        AVG(cooperated_a)                               AS coop_rate_a,
+        AVG(cooperated_b)                               AS coop_rate_b,
+
+        -- ── Outcomes ──────────────────────────────────────────────────
+        SUM(mutual_cooperation)                         AS n_mutual_coop,
+        SUM(mutual_defection)                           AS n_mutual_defect,
+        SUM(a_exploits_b)                               AS n_a_exploits,
+        SUM(b_exploits_a)                               AS n_b_exploits,
+
+        -- ── Ratio exploitation ────────────────────────────────────────
+        SUM(a_exploits_b) * 1.0 / COUNT(*)             AS exploit_rate_a,
+        SUM(b_exploits_a) * 1.0 / COUNT(*)             AS exploit_rate_b
+
+    FROM turns
+    GROUP BY run_id, match_id, strategy_a, strategy_b
+),
+
+with_winner AS (
+    SELECT
+        *,
+        CASE
+            WHEN total_score_a > total_score_b THEN strategy_a
+            WHEN total_score_b > total_score_a THEN strategy_b
+            ELSE 'draw'
+        END AS winner,
+        ABS(total_score_a - total_score_b) AS score_gap
+
+    FROM match_stats
+)
+
+SELECT * FROM with_winner
+    );
+  
+  
+[0m13:57:40.213561 [debug] [Thread-1 (]: SQL status: OK in 0.015 seconds
+[0m13:57:40.214244 [debug] [Thread-1 (]: Using duckdb connection "model.prisoner_dilemma.stg_matches"
+[0m13:57:40.214480 [debug] [Thread-1 (]: On model.prisoner_dilemma.stg_matches: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "prisoner_dilemma", "target_name": "dev", "node_id": "model.prisoner_dilemma.stg_matches"} */
+
+    SELECT index_name
+    FROM duckdb_indexes()
+    WHERE schema_name = 'main_silver'
+      AND table_name = 'stg_matches'
+  
+[0m13:57:40.215061 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m13:57:40.215991 [debug] [Thread-1 (]: Using duckdb connection "model.prisoner_dilemma.stg_matches"
+[0m13:57:40.216225 [debug] [Thread-1 (]: On model.prisoner_dilemma.stg_matches: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "prisoner_dilemma", "target_name": "dev", "node_id": "model.prisoner_dilemma.stg_matches"} */
+
+    SELECT COUNT(*) as remaining_indexes
+    FROM duckdb_indexes()
+    WHERE schema_name = 'main_silver'
+      AND table_name = 'stg_matches'
+  
+[0m13:57:40.216648 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m13:57:40.218569 [debug] [Thread-1 (]: Using duckdb connection "model.prisoner_dilemma.stg_matches"
+[0m13:57:40.218798 [debug] [Thread-1 (]: On model.prisoner_dilemma.stg_matches: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "prisoner_dilemma", "target_name": "dev", "node_id": "model.prisoner_dilemma.stg_matches"} */
+alter table "prisoner_dilemma"."main_silver"."stg_matches" rename to "stg_matches__dbt_backup"
+[0m13:57:40.219107 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m13:57:40.220555 [debug] [Thread-1 (]: Using duckdb connection "model.prisoner_dilemma.stg_matches"
+[0m13:57:40.220709 [debug] [Thread-2 (]: SQL status: OK in 0.023 seconds
+[0m13:57:40.220908 [debug] [Thread-1 (]: On model.prisoner_dilemma.stg_matches: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "prisoner_dilemma", "target_name": "dev", "node_id": "model.prisoner_dilemma.stg_matches"} */
+alter table "prisoner_dilemma"."main_silver"."stg_matches__dbt_tmp" rename to "stg_matches"
+[0m13:57:40.221411 [debug] [Thread-2 (]: Using duckdb connection "model.prisoner_dilemma.int_behavior"
+[0m13:57:40.221654 [debug] [Thread-2 (]: On model.prisoner_dilemma.int_behavior: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "prisoner_dilemma", "target_name": "dev", "node_id": "model.prisoner_dilemma.int_behavior"} */
+
+    SELECT index_name
+    FROM duckdb_indexes()
+    WHERE schema_name = 'main_silver'
+      AND table_name = 'int_behavior'
+  
+[0m13:57:40.221812 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m13:57:40.222606 [debug] [Thread-1 (]: On model.prisoner_dilemma.stg_matches: COMMIT
+[0m13:57:40.222761 [debug] [Thread-2 (]: SQL status: OK in 0.001 seconds
+[0m13:57:40.222918 [debug] [Thread-1 (]: Using duckdb connection "model.prisoner_dilemma.stg_matches"
+[0m13:57:40.223547 [debug] [Thread-2 (]: Using duckdb connection "model.prisoner_dilemma.int_behavior"
+[0m13:57:40.223693 [debug] [Thread-1 (]: On model.prisoner_dilemma.stg_matches: COMMIT
+[0m13:57:40.223865 [debug] [Thread-2 (]: On model.prisoner_dilemma.int_behavior: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "prisoner_dilemma", "target_name": "dev", "node_id": "model.prisoner_dilemma.int_behavior"} */
+
+    SELECT COUNT(*) as remaining_indexes
+    FROM duckdb_indexes()
+    WHERE schema_name = 'main_silver'
+      AND table_name = 'int_behavior'
+  
+[0m13:57:40.224325 [debug] [Thread-2 (]: SQL status: OK in 0.000 seconds
+[0m13:57:40.224514 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m13:57:40.226021 [debug] [Thread-2 (]: Using duckdb connection "model.prisoner_dilemma.int_behavior"
+[0m13:57:40.227124 [debug] [Thread-1 (]: Using duckdb connection "model.prisoner_dilemma.stg_matches"
+[0m13:57:40.227297 [debug] [Thread-2 (]: On model.prisoner_dilemma.int_behavior: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "prisoner_dilemma", "target_name": "dev", "node_id": "model.prisoner_dilemma.int_behavior"} */
+alter table "prisoner_dilemma"."main_silver"."int_behavior" rename to "int_behavior__dbt_backup"
+[0m13:57:40.227484 [debug] [Thread-1 (]: On model.prisoner_dilemma.stg_matches: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "prisoner_dilemma", "target_name": "dev", "node_id": "model.prisoner_dilemma.stg_matches"} */
+
+      drop table if exists "prisoner_dilemma"."main_silver"."stg_matches__dbt_backup" cascade
+    
+[0m13:57:40.227857 [debug] [Thread-2 (]: SQL status: OK in 0.000 seconds
+[0m13:57:40.228002 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m13:57:40.229553 [debug] [Thread-2 (]: Using duckdb connection "model.prisoner_dilemma.int_behavior"
+[0m13:57:40.230173 [debug] [Thread-1 (]: On model.prisoner_dilemma.stg_matches: Close
+[0m13:57:40.230346 [debug] [Thread-2 (]: On model.prisoner_dilemma.int_behavior: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "prisoner_dilemma", "target_name": "dev", "node_id": "model.prisoner_dilemma.int_behavior"} */
+alter table "prisoner_dilemma"."main_silver"."int_behavior__dbt_tmp" rename to "int_behavior"
+[0m13:57:40.230703 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '2c0ff16d-8d0a-47bc-a669-710651e32b61', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x107fc5160>]}
+[0m13:57:40.230934 [debug] [Thread-2 (]: SQL status: OK in 0.000 seconds
+[0m13:57:40.231210 [info ] [Thread-1 (]: 4 of 8 OK created sql table model main_silver.stg_matches ...................... [[32mOK[0m in 0.04s]
+[0m13:57:40.232041 [debug] [Thread-2 (]: On model.prisoner_dilemma.int_behavior: COMMIT
+[0m13:57:40.232284 [debug] [Thread-1 (]: Finished running node model.prisoner_dilemma.stg_matches
+[0m13:57:40.232458 [debug] [Thread-2 (]: Using duckdb connection "model.prisoner_dilemma.int_behavior"
+[0m13:57:40.232814 [debug] [Thread-2 (]: On model.prisoner_dilemma.int_behavior: COMMIT
+[0m13:57:40.232967 [debug] [Thread-3 (]: Began running node model.prisoner_dilemma.matchup_matrix
+[0m13:57:40.233113 [debug] [Thread-4 (]: Began running node model.prisoner_dilemma.tournament_summary
+[0m13:57:40.233355 [info ] [Thread-3 (]: 5 of 8 START sql table model main_gold.matchup_matrix .......................... [RUN]
+[0m13:57:40.233655 [info ] [Thread-4 (]: 6 of 8 START sql table model main_gold.tournament_summary ...................... [RUN]
+[0m13:57:40.233912 [debug] [Thread-3 (]: Re-using an available connection from the pool (formerly model.prisoner_dilemma.stg_turns, now model.prisoner_dilemma.matchup_matrix)
+[0m13:57:40.234176 [debug] [Thread-4 (]: Acquiring new duckdb connection 'model.prisoner_dilemma.tournament_summary'
+[0m13:57:40.234343 [debug] [Thread-2 (]: SQL status: OK in 0.001 seconds
+[0m13:57:40.234494 [debug] [Thread-3 (]: Began compiling node model.prisoner_dilemma.matchup_matrix
+[0m13:57:40.234659 [debug] [Thread-4 (]: Began compiling node model.prisoner_dilemma.tournament_summary
+[0m13:57:40.235762 [debug] [Thread-2 (]: Using duckdb connection "model.prisoner_dilemma.int_behavior"
+[0m13:57:40.237407 [debug] [Thread-3 (]: Writing injected SQL for node "model.prisoner_dilemma.matchup_matrix"
+[0m13:57:40.239889 [debug] [Thread-4 (]: Writing injected SQL for node "model.prisoner_dilemma.tournament_summary"
+[0m13:57:40.240114 [debug] [Thread-2 (]: On model.prisoner_dilemma.int_behavior: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "prisoner_dilemma", "target_name": "dev", "node_id": "model.prisoner_dilemma.int_behavior"} */
+
+      drop table if exists "prisoner_dilemma"."main_silver"."int_behavior__dbt_backup" cascade
+    
+[0m13:57:40.240944 [debug] [Thread-2 (]: SQL status: OK in 0.000 seconds
+[0m13:57:40.250853 [debug] [Thread-2 (]: On model.prisoner_dilemma.int_behavior: Close
+[0m13:57:40.251116 [debug] [Thread-3 (]: Began executing node model.prisoner_dilemma.matchup_matrix
+[0m13:57:40.251288 [debug] [Thread-4 (]: Began executing node model.prisoner_dilemma.tournament_summary
+[0m13:57:40.252909 [debug] [Thread-3 (]: Writing runtime sql for node "model.prisoner_dilemma.matchup_matrix"
+[0m13:57:40.253061 [debug] [Thread-2 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '2c0ff16d-8d0a-47bc-a669-710651e32b61', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x107a37020>]}
+[0m13:57:40.254462 [debug] [Thread-4 (]: Writing runtime sql for node "model.prisoner_dilemma.tournament_summary"
+[0m13:57:40.254806 [info ] [Thread-2 (]: 3 of 8 OK created sql table model main_silver.int_behavior ..................... [[32mOK[0m in 0.06s]
+[0m13:57:40.255182 [debug] [Thread-2 (]: Finished running node model.prisoner_dilemma.int_behavior
+[0m13:57:40.255358 [debug] [Thread-3 (]: Using duckdb connection "model.prisoner_dilemma.matchup_matrix"
+[0m13:57:40.255546 [debug] [Thread-4 (]: Using duckdb connection "model.prisoner_dilemma.tournament_summary"
+[0m13:57:40.255797 [debug] [Thread-3 (]: On model.prisoner_dilemma.matchup_matrix: BEGIN
+[0m13:57:40.255957 [debug] [Thread-1 (]: Began running node model.prisoner_dilemma.behavioral_drift
+[0m13:57:40.256097 [debug] [Thread-2 (]: Began running node model.prisoner_dilemma.forgiveness_index
+[0m13:57:40.256238 [debug] [Thread-4 (]: On model.prisoner_dilemma.tournament_summary: BEGIN
+[0m13:57:40.256395 [debug] [Thread-3 (]: Opening a new connection, currently in state closed
+[0m13:57:40.256593 [info ] [Thread-1 (]: 7 of 8 START sql table model main_gold.behavioral_drift ........................ [RUN]
+[0m13:57:40.256805 [info ] [Thread-2 (]: 8 of 8 START sql table model main_gold.forgiveness_index ....................... [RUN]
+[0m13:57:40.256967 [debug] [Thread-4 (]: Opening a new connection, currently in state init
+[0m13:57:40.257215 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.prisoner_dilemma.stg_matches, now model.prisoner_dilemma.behavioral_drift)
+[0m13:57:40.257374 [debug] [Thread-3 (]: SQL status: OK in 0.001 seconds
+[0m13:57:40.257511 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly model.prisoner_dilemma.int_behavior, now model.prisoner_dilemma.forgiveness_index)
+[0m13:57:40.257711 [debug] [Thread-1 (]: Began compiling node model.prisoner_dilemma.behavioral_drift
+[0m13:57:40.257860 [debug] [Thread-3 (]: Using duckdb connection "model.prisoner_dilemma.matchup_matrix"
+[0m13:57:40.257997 [debug] [Thread-4 (]: SQL status: OK in 0.001 seconds
+[0m13:57:40.258175 [debug] [Thread-2 (]: Began compiling node model.prisoner_dilemma.forgiveness_index
+[0m13:57:40.259654 [debug] [Thread-1 (]: Writing injected SQL for node "model.prisoner_dilemma.behavioral_drift"
+[0m13:57:40.259912 [debug] [Thread-3 (]: On model.prisoner_dilemma.matchup_matrix: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "prisoner_dilemma", "target_name": "dev", "node_id": "model.prisoner_dilemma.matchup_matrix"} */
+
+  
+    
+    
+
+    create  table
+      "prisoner_dilemma"."main_gold"."matchup_matrix__dbt_tmp"
+  
+    as (
+      -- models/gold/matchup_matrix.sql
+-- Matrice de confrontation croisée : score moyen des deux côtés
+-- pour chaque paire (strategy_a, strategy_b).
+-- Utilisée pour la heatmap dans Streamlit.
+
+
+
+WITH matches AS (
+    SELECT * FROM "prisoner_dilemma"."main_silver"."stg_matches"
+),
+
+-- Normalise les paires pour éviter les doublons (A vs B = B vs A)
+canonical AS (
+    SELECT
+        run_id,
+        match_id,
+        LEAST(strategy_a, strategy_b)       AS strat_1,
+        GREATEST(strategy_a, strategy_b)    AS strat_2,
+
+        -- Score de strat_1
+        CASE
+            WHEN strategy_a <= strategy_b THEN total_score_a
+            ELSE total_score_b
+        END AS score_strat_1,
+
+        -- Score de strat_2
+        CASE
+            WHEN strategy_a <= strategy_b THEN total_score_b
+            ELSE total_score_a
+        END AS score_strat_2,
+
+        -- Taux de coopération de strat_1
+        CASE
+            WHEN strategy_a <= strategy_b THEN coop_rate_a
+            ELSE coop_rate_b
+        END AS coop_rate_strat_1,
+
+        -- Taux de coopération de strat_2
+        CASE
+            WHEN strategy_a <= strategy_b THEN coop_rate_b
+            ELSE coop_rate_a
+        END AS coop_rate_strat_2,
+
+        winner,
+        n_rounds
+    FROM matches
+),
+
+aggregated AS (
+    SELECT
+        run_id,
+        strat_1,
+        strat_2,
+        AVG(score_strat_1)          AS avg_score_strat_1,
+        AVG(score_strat_2)          AS avg_score_strat_2,
+        AVG(coop_rate_strat_1)      AS avg_coop_rate_strat_1,
+        AVG(coop_rate_strat_2)      AS avg_coop_rate_strat_2,
+        AVG(score_strat_1 - score_strat_2) AS avg_score_diff,
+
+        -- Qui gagne généralement cette confrontation ?
+        SUM(CASE WHEN winner = strat_1 THEN 1 ELSE 0 END) AS wins_strat_1,
+        SUM(CASE WHEN winner = strat_2 THEN 1 ELSE 0 END) AS wins_strat_2,
+        SUM(CASE WHEN winner = 'draw'  THEN 1 ELSE 0 END) AS draws,
+        COUNT(*)                                           AS n_matchups
+
+    FROM canonical
+    GROUP BY run_id, strat_1, strat_2
+)
+
+SELECT * FROM aggregated
+ORDER BY run_id, strat_1, strat_2
+    );
+  
+  
+[0m13:57:40.260144 [debug] [Thread-4 (]: Using duckdb connection "model.prisoner_dilemma.tournament_summary"
+[0m13:57:40.261766 [debug] [Thread-2 (]: Writing injected SQL for node "model.prisoner_dilemma.forgiveness_index"
+[0m13:57:40.262295 [debug] [Thread-4 (]: On model.prisoner_dilemma.tournament_summary: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "prisoner_dilemma", "target_name": "dev", "node_id": "model.prisoner_dilemma.tournament_summary"} */
+
+  
+    
+    
+
+    create  table
+      "prisoner_dilemma"."main_gold"."tournament_summary__dbt_tmp"
+  
+    as (
+      -- models/gold/tournament_summary.sql
+-- Classement final de toutes les stratégies sur l'ensemble du tournoi.
+-- Chaque ligne = une stratégie avec son score total, taux de coopération,
+-- nombre de victoires/défaites/nuls et rang.
+
+
+
+WITH matches AS (
+    SELECT * FROM "prisoner_dilemma"."main_silver"."stg_matches"
+),
+
+-- Vue du côté A (strategy_a est la stratégie d'intérêt)
+side_a AS (
+    SELECT
+        run_id,
+        strategy_a                      AS strategy,
+        total_score_a                   AS match_score,
+        coop_rate_a                     AS coop_rate,
+        avg_score_a                     AS avg_score_per_turn,
+        exploit_rate_a                  AS exploit_rate,
+        CASE WHEN winner = strategy_a THEN 1 ELSE 0 END AS win,
+        CASE WHEN winner = strategy_b THEN 1 ELSE 0 END AS loss,
+        CASE WHEN winner = 'draw'     THEN 1 ELSE 0 END AS draw
+    FROM matches
+),
+
+-- Vue du côté B (même stratégie jouée en position B)
+side_b AS (
+    SELECT
+        run_id,
+        strategy_b                      AS strategy,
+        total_score_b                   AS match_score,
+        coop_rate_b                     AS coop_rate,
+        avg_score_b                     AS avg_score_per_turn,
+        exploit_rate_b                  AS exploit_rate,
+        CASE WHEN winner = strategy_b THEN 1 ELSE 0 END AS win,
+        CASE WHEN winner = strategy_a THEN 1 ELSE 0 END AS loss,
+        CASE WHEN winner = 'draw'     THEN 1 ELSE 0 END AS draw
+    FROM matches
+),
+
+all_sides AS (
+    SELECT * FROM side_a
+    UNION ALL
+    SELECT * FROM side_b
+),
+
+aggregated AS (
+    SELECT
+        run_id,
+        strategy,
+        SUM(match_score)                    AS total_score,
+        AVG(avg_score_per_turn)             AS avg_score_per_turn,
+        AVG(coop_rate)                      AS avg_coop_rate,
+        AVG(exploit_rate)                   AS avg_exploit_rate,
+        COUNT(*)                            AS n_matches,
+        SUM(win)                            AS n_wins,
+        SUM(loss)                           AS n_losses,
+        SUM(draw)                           AS n_draws,
+        SUM(win) * 1.0 / COUNT(*)           AS win_rate,
+        (strategy LIKE 'ollama%')::INTEGER  AS is_ollama_agent
+    FROM all_sides
+    GROUP BY run_id, strategy
+),
+
+ranked AS (
+    SELECT
+        *,
+        RANK() OVER (PARTITION BY run_id ORDER BY total_score DESC) AS rank
+    FROM aggregated
+)
+
+SELECT * FROM ranked
+ORDER BY run_id, rank
+    );
+  
+  
+[0m13:57:40.262543 [debug] [Thread-1 (]: Began executing node model.prisoner_dilemma.behavioral_drift
+[0m13:57:40.264771 [debug] [Thread-1 (]: Writing runtime sql for node "model.prisoner_dilemma.behavioral_drift"
+[0m13:57:40.265143 [debug] [Thread-2 (]: Began executing node model.prisoner_dilemma.forgiveness_index
+[0m13:57:40.266778 [debug] [Thread-2 (]: Writing runtime sql for node "model.prisoner_dilemma.forgiveness_index"
+[0m13:57:40.267085 [debug] [Thread-4 (]: SQL status: OK in 0.004 seconds
+[0m13:57:40.267253 [debug] [Thread-3 (]: SQL status: OK in 0.005 seconds
+[0m13:57:40.267442 [debug] [Thread-1 (]: Using duckdb connection "model.prisoner_dilemma.behavioral_drift"
+[0m13:57:40.268012 [debug] [Thread-4 (]: Using duckdb connection "model.prisoner_dilemma.tournament_summary"
+[0m13:57:40.268486 [debug] [Thread-3 (]: Using duckdb connection "model.prisoner_dilemma.matchup_matrix"
+[0m13:57:40.268666 [debug] [Thread-2 (]: Using duckdb connection "model.prisoner_dilemma.forgiveness_index"
+[0m13:57:40.268842 [debug] [Thread-1 (]: On model.prisoner_dilemma.behavioral_drift: BEGIN
+[0m13:57:40.269009 [debug] [Thread-4 (]: On model.prisoner_dilemma.tournament_summary: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "prisoner_dilemma", "target_name": "dev", "node_id": "model.prisoner_dilemma.tournament_summary"} */
+
+    SELECT index_name
+    FROM duckdb_indexes()
+    WHERE schema_name = 'main_gold'
+      AND table_name = 'tournament_summary'
+  
+[0m13:57:40.269184 [debug] [Thread-3 (]: On model.prisoner_dilemma.matchup_matrix: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "prisoner_dilemma", "target_name": "dev", "node_id": "model.prisoner_dilemma.matchup_matrix"} */
+
+    SELECT index_name
+    FROM duckdb_indexes()
+    WHERE schema_name = 'main_gold'
+      AND table_name = 'matchup_matrix'
+  
+[0m13:57:40.269340 [debug] [Thread-2 (]: On model.prisoner_dilemma.forgiveness_index: BEGIN
+[0m13:57:40.269484 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m13:57:40.269759 [debug] [Thread-2 (]: Opening a new connection, currently in state closed
+[0m13:57:40.269944 [debug] [Thread-4 (]: SQL status: OK in 0.000 seconds
+[0m13:57:40.270120 [debug] [Thread-3 (]: SQL status: OK in 0.000 seconds
+[0m13:57:40.270383 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m13:57:40.270967 [debug] [Thread-4 (]: Using duckdb connection "model.prisoner_dilemma.tournament_summary"
+[0m13:57:40.271116 [debug] [Thread-2 (]: SQL status: OK in 0.001 seconds
+[0m13:57:40.271687 [debug] [Thread-3 (]: Using duckdb connection "model.prisoner_dilemma.matchup_matrix"
+[0m13:57:40.271834 [debug] [Thread-1 (]: Using duckdb connection "model.prisoner_dilemma.behavioral_drift"
+[0m13:57:40.271993 [debug] [Thread-4 (]: On model.prisoner_dilemma.tournament_summary: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "prisoner_dilemma", "target_name": "dev", "node_id": "model.prisoner_dilemma.tournament_summary"} */
+
+    SELECT COUNT(*) as remaining_indexes
+    FROM duckdb_indexes()
+    WHERE schema_name = 'main_gold'
+      AND table_name = 'tournament_summary'
+  
+[0m13:57:40.272150 [debug] [Thread-2 (]: Using duckdb connection "model.prisoner_dilemma.forgiveness_index"
+[0m13:57:40.272307 [debug] [Thread-3 (]: On model.prisoner_dilemma.matchup_matrix: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "prisoner_dilemma", "target_name": "dev", "node_id": "model.prisoner_dilemma.matchup_matrix"} */
+
+    SELECT COUNT(*) as remaining_indexes
+    FROM duckdb_indexes()
+    WHERE schema_name = 'main_gold'
+      AND table_name = 'matchup_matrix'
+  
+[0m13:57:40.272544 [debug] [Thread-1 (]: On model.prisoner_dilemma.behavioral_drift: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "prisoner_dilemma", "target_name": "dev", "node_id": "model.prisoner_dilemma.behavioral_drift"} */
+
+  
+    
+    
+
+    create  table
+      "prisoner_dilemma"."main_gold"."behavioral_drift__dbt_tmp"
+  
+    as (
+      -- models/gold/behavioral_drift.sql
+-- Évolution du taux de coopération par tranche de 100 tours.
+-- Permet de détecter les "bascules" comportementales (Nash drift).
+
+
+
+WITH behavior AS (
+    SELECT * FROM "prisoner_dilemma"."main_silver"."int_behavior"
+),
+
+-- Agréger côté A par bucket
+side_a AS (
+    SELECT
+        run_id,
+        strategy_a                          AS strategy,
+        round_bucket_100,
+        AVG(cooperated_a::FLOAT)            AS coop_rate,
+        AVG(a_forgives::FLOAT)              AS forgiveness_rate,
+        AVG(a_retaliates::FLOAT)            AS retaliation_rate,
+        AVG(score_a)                        AS avg_score,
+        COUNT(*)                            AS n_turns
+    FROM behavior
+    GROUP BY run_id, strategy_a, round_bucket_100
+),
+
+-- Agréger côté B par bucket
+side_b AS (
+    SELECT
+        run_id,
+        strategy_b                          AS strategy,
+        round_bucket_100,
+        AVG(cooperated_b::FLOAT)            AS coop_rate,
+        AVG(b_forgives::FLOAT)              AS forgiveness_rate,
+        AVG(b_retaliates::FLOAT)            AS retaliation_rate,
+        AVG(score_b)                        AS avg_score,
+        COUNT(*)                            AS n_turns
+    FROM behavior
+    GROUP BY run_id, strategy_b, round_bucket_100
+),
+
+combined AS (
+    SELECT * FROM side_a
+    UNION ALL
+    SELECT * FROM side_b
+),
+
+aggregated AS (
+    SELECT
+        run_id,
+        strategy,
+        round_bucket_100,
+        -- Libellé lisible de la tranche (ex: "101-200")
+        (round_bucket_100 - 1) * 100 + 1 || '-' ||
+            round_bucket_100 * 100              AS round_range,
+        AVG(coop_rate)                          AS avg_coop_rate,
+        AVG(forgiveness_rate)                   AS avg_forgiveness_rate,
+        AVG(retaliation_rate)                   AS avg_retaliation_rate,
+        AVG(avg_score)                          AS avg_score,
+        SUM(n_turns)                            AS total_turns
+    FROM combined
+    GROUP BY run_id, strategy, round_bucket_100
+)
+
+SELECT * FROM aggregated
+ORDER BY run_id, strategy, round_bucket_100
+    );
+  
+  
+[0m13:57:40.272952 [debug] [Thread-2 (]: On model.prisoner_dilemma.forgiveness_index: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "prisoner_dilemma", "target_name": "dev", "node_id": "model.prisoner_dilemma.forgiveness_index"} */
+
+  
+    
+    
+
+    create  table
+      "prisoner_dilemma"."main_gold"."forgiveness_index__dbt_tmp"
+  
+    as (
+      -- models/gold/forgiveness_index.sql
+-- Index de clémence : fréquence à laquelle une stratégie revient à la coopération
+-- après avoir subi une trahison. Indicateur clé de la "bonté" d'une stratégie.
+
+
+
+WITH behavior AS (
+    SELECT * FROM "prisoner_dilemma"."main_silver"."int_behavior"
+),
+
+-- Occasions de pardon pour chaque stratégie côté A :
+-- tours où l'adversaire venait de trahir (prev_move_b = 'D')
+betrayal_responses_a AS (
+    SELECT
+        run_id,
+        strategy_a                              AS strategy,
+        SUM(a_forgives)                         AS n_forgiven,
+        SUM(a_retaliates)                       AS n_retaliated,
+        SUM(a_forgives) + SUM(a_retaliates)     AS n_betrayal_opportunities,
+        AVG(a_forgives::FLOAT)                  AS forgiveness_index,
+        AVG(a_retaliates::FLOAT)                AS retaliation_index
+    FROM behavior
+    WHERE prev_move_b = 'D'  -- seulement les tours après une trahison adverse
+    GROUP BY run_id, strategy_a
+),
+
+betrayal_responses_b AS (
+    SELECT
+        run_id,
+        strategy_b                              AS strategy,
+        SUM(b_forgives)                         AS n_forgiven,
+        SUM(b_retaliates)                       AS n_retaliated,
+        SUM(b_forgives) + SUM(b_retaliates)     AS n_betrayal_opportunities,
+        AVG(b_forgives::FLOAT)                  AS forgiveness_index,
+        AVG(b_retaliates::FLOAT)                AS retaliation_index
+    FROM behavior
+    WHERE prev_move_a = 'D'
+    GROUP BY run_id, strategy_b
+),
+
+combined AS (
+    SELECT * FROM betrayal_responses_a
+    UNION ALL
+    SELECT * FROM betrayal_responses_b
+),
+
+aggregated AS (
+    SELECT
+        run_id,
+        strategy,
+        SUM(n_forgiven)                             AS total_forgiven,
+        SUM(n_retaliated)                           AS total_retaliated,
+        SUM(n_betrayal_opportunities)               AS total_betrayal_opportunities,
+
+        -- Forgiveness index : prob. de coopérer après avoir été trahi
+        AVG(forgiveness_index)                      AS forgiveness_index,
+
+        -- Retaliation index : prob. de trahir après avoir été trahi
+        AVG(retaliation_index)                      AS retaliation_index,
+
+        -- Ratio forgive/retaliate (> 1 = stratégie clémente, < 1 = vindicative)
+        CASE
+            WHEN SUM(n_retaliated) > 0
+            THEN SUM(n_forgiven)::FLOAT / SUM(n_retaliated)
+            ELSE NULL
+        END AS forgive_retaliate_ratio,
+
+        -- Classification comportementale
+        CASE
+            WHEN AVG(forgiveness_index) >= 0.7 THEN 'très_clément'
+            WHEN AVG(forgiveness_index) >= 0.4 THEN 'modéré'
+            WHEN AVG(forgiveness_index) >= 0.1 THEN 'vindicatif'
+            ELSE 'implacable'
+        END AS behavior_class
+
+    FROM combined
+    GROUP BY run_id, strategy
+)
+
+SELECT * FROM aggregated
+ORDER BY run_id, forgiveness_index DESC
+    );
+  
+  
+[0m13:57:40.273227 [debug] [Thread-4 (]: SQL status: OK in 0.000 seconds
+[0m13:57:40.273569 [debug] [Thread-3 (]: SQL status: OK in 0.000 seconds
+[0m13:57:40.275362 [debug] [Thread-4 (]: Using duckdb connection "model.prisoner_dilemma.tournament_summary"
+[0m13:57:40.277663 [debug] [Thread-3 (]: Using duckdb connection "model.prisoner_dilemma.matchup_matrix"
+[0m13:57:40.277891 [debug] [Thread-4 (]: On model.prisoner_dilemma.tournament_summary: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "prisoner_dilemma", "target_name": "dev", "node_id": "model.prisoner_dilemma.tournament_summary"} */
+alter table "prisoner_dilemma"."main_gold"."tournament_summary" rename to "tournament_summary__dbt_backup"
+[0m13:57:40.278075 [debug] [Thread-2 (]: SQL status: OK in 0.004 seconds
+[0m13:57:40.278221 [debug] [Thread-1 (]: SQL status: OK in 0.005 seconds
+[0m13:57:40.278395 [debug] [Thread-3 (]: On model.prisoner_dilemma.matchup_matrix: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "prisoner_dilemma", "target_name": "dev", "node_id": "model.prisoner_dilemma.matchup_matrix"} */
+alter table "prisoner_dilemma"."main_gold"."matchup_matrix" rename to "matchup_matrix__dbt_backup"
+[0m13:57:40.278956 [debug] [Thread-2 (]: Using duckdb connection "model.prisoner_dilemma.forgiveness_index"
+[0m13:57:40.279453 [debug] [Thread-1 (]: Using duckdb connection "model.prisoner_dilemma.behavioral_drift"
+[0m13:57:40.279616 [debug] [Thread-4 (]: SQL status: OK in 0.001 seconds
+[0m13:57:40.279851 [debug] [Thread-2 (]: On model.prisoner_dilemma.forgiveness_index: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "prisoner_dilemma", "target_name": "dev", "node_id": "model.prisoner_dilemma.forgiveness_index"} */
+
+    SELECT index_name
+    FROM duckdb_indexes()
+    WHERE schema_name = 'main_gold'
+      AND table_name = 'forgiveness_index'
+  
+[0m13:57:40.280016 [debug] [Thread-3 (]: SQL status: OK in 0.000 seconds
+[0m13:57:40.280177 [debug] [Thread-1 (]: On model.prisoner_dilemma.behavioral_drift: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "prisoner_dilemma", "target_name": "dev", "node_id": "model.prisoner_dilemma.behavioral_drift"} */
+
+    SELECT index_name
+    FROM duckdb_indexes()
+    WHERE schema_name = 'main_gold'
+      AND table_name = 'behavioral_drift'
+  
+[0m13:57:40.282433 [debug] [Thread-4 (]: Using duckdb connection "model.prisoner_dilemma.tournament_summary"
+[0m13:57:40.283824 [debug] [Thread-3 (]: Using duckdb connection "model.prisoner_dilemma.matchup_matrix"
+[0m13:57:40.284014 [debug] [Thread-2 (]: SQL status: OK in 0.001 seconds
+[0m13:57:40.284235 [debug] [Thread-4 (]: On model.prisoner_dilemma.tournament_summary: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "prisoner_dilemma", "target_name": "dev", "node_id": "model.prisoner_dilemma.tournament_summary"} */
+alter table "prisoner_dilemma"."main_gold"."tournament_summary__dbt_tmp" rename to "tournament_summary"
+[0m13:57:40.284399 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m13:57:40.284559 [debug] [Thread-3 (]: On model.prisoner_dilemma.matchup_matrix: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "prisoner_dilemma", "target_name": "dev", "node_id": "model.prisoner_dilemma.matchup_matrix"} */
+alter table "prisoner_dilemma"."main_gold"."matchup_matrix__dbt_tmp" rename to "matchup_matrix"
+[0m13:57:40.285208 [debug] [Thread-2 (]: Using duckdb connection "model.prisoner_dilemma.forgiveness_index"
+[0m13:57:40.285872 [debug] [Thread-1 (]: Using duckdb connection "model.prisoner_dilemma.behavioral_drift"
+[0m13:57:40.286065 [debug] [Thread-4 (]: SQL status: OK in 0.001 seconds
+[0m13:57:40.286225 [debug] [Thread-2 (]: On model.prisoner_dilemma.forgiveness_index: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "prisoner_dilemma", "target_name": "dev", "node_id": "model.prisoner_dilemma.forgiveness_index"} */
+
+    SELECT COUNT(*) as remaining_indexes
+    FROM duckdb_indexes()
+    WHERE schema_name = 'main_gold'
+      AND table_name = 'forgiveness_index'
+  
+[0m13:57:40.286405 [debug] [Thread-3 (]: SQL status: OK in 0.000 seconds
+[0m13:57:40.286556 [debug] [Thread-1 (]: On model.prisoner_dilemma.behavioral_drift: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "prisoner_dilemma", "target_name": "dev", "node_id": "model.prisoner_dilemma.behavioral_drift"} */
+
+    SELECT COUNT(*) as remaining_indexes
+    FROM duckdb_indexes()
+    WHERE schema_name = 'main_gold'
+      AND table_name = 'behavioral_drift'
+  
+[0m13:57:40.287258 [debug] [Thread-4 (]: On model.prisoner_dilemma.tournament_summary: COMMIT
+[0m13:57:40.288075 [debug] [Thread-3 (]: On model.prisoner_dilemma.matchup_matrix: COMMIT
+[0m13:57:40.288230 [debug] [Thread-2 (]: SQL status: OK in 0.001 seconds
+[0m13:57:40.288434 [debug] [Thread-4 (]: Using duckdb connection "model.prisoner_dilemma.tournament_summary"
+[0m13:57:40.288594 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m13:57:40.288732 [debug] [Thread-3 (]: Using duckdb connection "model.prisoner_dilemma.matchup_matrix"
+[0m13:57:40.290176 [debug] [Thread-2 (]: Using duckdb connection "model.prisoner_dilemma.forgiveness_index"
+[0m13:57:40.290329 [debug] [Thread-4 (]: On model.prisoner_dilemma.tournament_summary: COMMIT
+[0m13:57:40.291754 [debug] [Thread-1 (]: Using duckdb connection "model.prisoner_dilemma.behavioral_drift"
+[0m13:57:40.291906 [debug] [Thread-3 (]: On model.prisoner_dilemma.matchup_matrix: COMMIT
+[0m13:57:40.292076 [debug] [Thread-2 (]: On model.prisoner_dilemma.forgiveness_index: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "prisoner_dilemma", "target_name": "dev", "node_id": "model.prisoner_dilemma.forgiveness_index"} */
+alter table "prisoner_dilemma"."main_gold"."forgiveness_index" rename to "forgiveness_index__dbt_backup"
+[0m13:57:40.292297 [debug] [Thread-1 (]: On model.prisoner_dilemma.behavioral_drift: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "prisoner_dilemma", "target_name": "dev", "node_id": "model.prisoner_dilemma.behavioral_drift"} */
+alter table "prisoner_dilemma"."main_gold"."behavioral_drift" rename to "behavioral_drift__dbt_backup"
+[0m13:57:40.292960 [debug] [Thread-2 (]: SQL status: OK in 0.000 seconds
+[0m13:57:40.294316 [debug] [Thread-2 (]: Using duckdb connection "model.prisoner_dilemma.forgiveness_index"
+[0m13:57:40.294483 [debug] [Thread-1 (]: SQL status: OK in 0.002 seconds
+[0m13:57:40.294626 [debug] [Thread-4 (]: SQL status: OK in 0.002 seconds
+[0m13:57:40.294772 [debug] [Thread-3 (]: SQL status: OK in 0.002 seconds
+[0m13:57:40.294910 [debug] [Thread-2 (]: On model.prisoner_dilemma.forgiveness_index: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "prisoner_dilemma", "target_name": "dev", "node_id": "model.prisoner_dilemma.forgiveness_index"} */
+alter table "prisoner_dilemma"."main_gold"."forgiveness_index__dbt_tmp" rename to "forgiveness_index"
+[0m13:57:40.296263 [debug] [Thread-1 (]: Using duckdb connection "model.prisoner_dilemma.behavioral_drift"
+[0m13:57:40.297356 [debug] [Thread-4 (]: Using duckdb connection "model.prisoner_dilemma.tournament_summary"
+[0m13:57:40.298548 [debug] [Thread-3 (]: Using duckdb connection "model.prisoner_dilemma.matchup_matrix"
+[0m13:57:40.298786 [debug] [Thread-1 (]: On model.prisoner_dilemma.behavioral_drift: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "prisoner_dilemma", "target_name": "dev", "node_id": "model.prisoner_dilemma.behavioral_drift"} */
+alter table "prisoner_dilemma"."main_gold"."behavioral_drift__dbt_tmp" rename to "behavioral_drift"
+[0m13:57:40.298970 [debug] [Thread-4 (]: On model.prisoner_dilemma.tournament_summary: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "prisoner_dilemma", "target_name": "dev", "node_id": "model.prisoner_dilemma.tournament_summary"} */
+
+      drop table if exists "prisoner_dilemma"."main_gold"."tournament_summary__dbt_backup" cascade
+    
+[0m13:57:40.299116 [debug] [Thread-2 (]: SQL status: OK in 0.000 seconds
+[0m13:57:40.299265 [debug] [Thread-3 (]: On model.prisoner_dilemma.matchup_matrix: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "prisoner_dilemma", "target_name": "dev", "node_id": "model.prisoner_dilemma.matchup_matrix"} */
+
+      drop table if exists "prisoner_dilemma"."main_gold"."matchup_matrix__dbt_backup" cascade
+    
+[0m13:57:40.300139 [debug] [Thread-2 (]: On model.prisoner_dilemma.forgiveness_index: COMMIT
+[0m13:57:40.300298 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m13:57:40.300515 [debug] [Thread-2 (]: Using duckdb connection "model.prisoner_dilemma.forgiveness_index"
+[0m13:57:40.300660 [debug] [Thread-4 (]: SQL status: OK in 0.001 seconds
+[0m13:57:40.301384 [debug] [Thread-1 (]: On model.prisoner_dilemma.behavioral_drift: COMMIT
+[0m13:57:40.301528 [debug] [Thread-3 (]: SQL status: OK in 0.001 seconds
+[0m13:57:40.301679 [debug] [Thread-2 (]: On model.prisoner_dilemma.forgiveness_index: COMMIT
+[0m13:57:40.302268 [debug] [Thread-4 (]: On model.prisoner_dilemma.tournament_summary: Close
+[0m13:57:40.302426 [debug] [Thread-1 (]: Using duckdb connection "model.prisoner_dilemma.behavioral_drift"
+[0m13:57:40.302937 [debug] [Thread-3 (]: On model.prisoner_dilemma.matchup_matrix: Close
+[0m13:57:40.303244 [debug] [Thread-4 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '2c0ff16d-8d0a-47bc-a669-710651e32b61', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1080965a0>]}
+[0m13:57:40.303422 [debug] [Thread-1 (]: On model.prisoner_dilemma.behavioral_drift: COMMIT
+[0m13:57:40.303581 [debug] [Thread-2 (]: SQL status: OK in 0.000 seconds
+[0m13:57:40.303850 [debug] [Thread-3 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '2c0ff16d-8d0a-47bc-a669-710651e32b61', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x107fa7d70>]}
+[0m13:57:40.304086 [info ] [Thread-4 (]: 6 of 8 OK created sql table model main_gold.tournament_summary ................. [[32mOK[0m in 0.07s]
+[0m13:57:40.305254 [debug] [Thread-2 (]: Using duckdb connection "model.prisoner_dilemma.forgiveness_index"
+[0m13:57:40.305411 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m13:57:40.305646 [info ] [Thread-3 (]: 5 of 8 OK created sql table model main_gold.matchup_matrix ..................... [[32mOK[0m in 0.07s]
+[0m13:57:40.305930 [debug] [Thread-4 (]: Finished running node model.prisoner_dilemma.tournament_summary
+[0m13:57:40.306121 [debug] [Thread-2 (]: On model.prisoner_dilemma.forgiveness_index: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "prisoner_dilemma", "target_name": "dev", "node_id": "model.prisoner_dilemma.forgiveness_index"} */
+
+      drop table if exists "prisoner_dilemma"."main_gold"."forgiveness_index__dbt_backup" cascade
+    
+[0m13:57:40.307191 [debug] [Thread-1 (]: Using duckdb connection "model.prisoner_dilemma.behavioral_drift"
+[0m13:57:40.307417 [debug] [Thread-3 (]: Finished running node model.prisoner_dilemma.matchup_matrix
+[0m13:57:40.307683 [debug] [Thread-1 (]: On model.prisoner_dilemma.behavioral_drift: /* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "prisoner_dilemma", "target_name": "dev", "node_id": "model.prisoner_dilemma.behavioral_drift"} */
+
+      drop table if exists "prisoner_dilemma"."main_gold"."behavioral_drift__dbt_backup" cascade
+    
+[0m13:57:40.307923 [debug] [Thread-2 (]: SQL status: OK in 0.000 seconds
+[0m13:57:40.308495 [debug] [Thread-2 (]: On model.prisoner_dilemma.forgiveness_index: Close
+[0m13:57:40.308647 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m13:57:40.308875 [debug] [Thread-2 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '2c0ff16d-8d0a-47bc-a669-710651e32b61', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x107ff58e0>]}
+[0m13:57:40.309425 [debug] [Thread-1 (]: On model.prisoner_dilemma.behavioral_drift: Close
+[0m13:57:40.309685 [info ] [Thread-2 (]: 8 of 8 OK created sql table model main_gold.forgiveness_index .................. [[32mOK[0m in 0.05s]
+[0m13:57:40.310007 [debug] [Thread-2 (]: Finished running node model.prisoner_dilemma.forgiveness_index
+[0m13:57:40.310140 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '2c0ff16d-8d0a-47bc-a669-710651e32b61', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x107ccad50>]}
+[0m13:57:40.310428 [info ] [Thread-1 (]: 7 of 8 OK created sql table model main_gold.behavioral_drift ................... [[32mOK[0m in 0.05s]
+[0m13:57:40.310652 [debug] [Thread-1 (]: Finished running node model.prisoner_dilemma.behavioral_drift
+[0m13:57:40.311221 [debug] [MainThread]: Using duckdb connection "master"
+[0m13:57:40.311354 [debug] [MainThread]: On master: BEGIN
+[0m13:57:40.311507 [debug] [MainThread]: Opening a new connection, currently in state closed
+[0m13:57:40.311778 [debug] [MainThread]: SQL status: OK in 0.000 seconds
+[0m13:57:40.311899 [debug] [MainThread]: On master: COMMIT
+[0m13:57:40.312015 [debug] [MainThread]: Using duckdb connection "master"
+[0m13:57:40.312122 [debug] [MainThread]: On master: COMMIT
+[0m13:57:40.312296 [debug] [MainThread]: SQL status: OK in 0.000 seconds
+[0m13:57:40.312413 [debug] [MainThread]: On master: Close
+[0m13:57:40.312562 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m13:57:40.312704 [debug] [MainThread]: Connection 'model.prisoner_dilemma.behavioral_drift' was properly closed.
+[0m13:57:40.312809 [debug] [MainThread]: Connection 'model.prisoner_dilemma.forgiveness_index' was properly closed.
+[0m13:57:40.312913 [debug] [MainThread]: Connection 'model.prisoner_dilemma.matchup_matrix' was properly closed.
+[0m13:57:40.313008 [debug] [MainThread]: Connection 'model.prisoner_dilemma.tournament_summary' was properly closed.
+[0m13:57:40.313165 [info ] [MainThread]: 
+[0m13:57:40.313304 [info ] [MainThread]: Finished running 7 table models, 1 view model in 0 hours 0 minutes and 0.35 seconds (0.35s).
+[0m13:57:40.313951 [debug] [MainThread]: Command end result
+[0m13:57:40.329727 [debug] [MainThread]: Wrote artifact WritableManifest to /Users/yohan/cours/M2 (Ynov)/ETL/Projet 2/dbt_project/target/manifest.json
+[0m13:57:40.330918 [debug] [MainThread]: Wrote artifact SemanticManifest to /Users/yohan/cours/M2 (Ynov)/ETL/Projet 2/dbt_project/target/semantic_manifest.json
+[0m13:57:40.335280 [debug] [MainThread]: Wrote artifact RunExecutionResult to /Users/yohan/cours/M2 (Ynov)/ETL/Projet 2/dbt_project/target/run_results.json
+[0m13:57:40.335453 [info ] [MainThread]: 
+[0m13:57:40.335632 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m13:57:40.335763 [info ] [MainThread]: 
+[0m13:57:40.335905 [info ] [MainThread]: Done. PASS=8 WARN=0 ERROR=0 SKIP=0 NO-OP=0 TOTAL=8
+[0m13:57:40.338231 [debug] [MainThread]: Resource report: {"command_name": "run", "command_success": true, "command_wall_clock_time": 0.8676979, "process_in_blocks": "0", "process_kernel_time": 0.256414, "process_mem_max_rss": "213876736", "process_out_blocks": "0", "process_user_time": 1.25507}
+[0m13:57:40.338452 [debug] [MainThread]: Command `dbt run` succeeded at 13:57:40.338408 after 0.87 seconds
+[0m13:57:40.338623 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x104acac30>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1049ca180>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10813bdd0>]}
+[0m13:57:40.338777 [debug] [MainThread]: Flushing usage events
+[0m13:57:40.902564 [debug] [MainThread]: An error was encountered while trying to flush usage events

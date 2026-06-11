@@ -1,0 +1,75 @@
+version: 2
+
+models:
+  - name: raw_turns
+    description: "Vue Bronze : lecture directe des Parquets générés par simulate.py"
+    columns:
+      - name: run_id
+        description: "Identifiant unique du run de simulation"
+      - name: match_id
+        description: "Identifiant unique du match (run_id + numéro séquentiel)"
+      - name: round
+        description: "Numéro du tour dans le match (1 à N)"
+      - name: strategy_a
+        description: "Nom de la stratégie jouant en position A"
+      - name: strategy_b
+        description: "Nom de la stratégie jouant en position B"
+      - name: move_a
+        description: "Décision de A : C (coopère) ou D (trahit)"
+        tests:
+          - accepted_values:
+              values: ['C', 'D']
+      - name: move_b
+        description: "Décision de B : C (coopère) ou D (trahit)"
+        tests:
+          - accepted_values:
+              values: ['C', 'D']
+      - name: score_a
+        description: "Gain de A pour ce tour (0, 1, 3 ou 5)"
+      - name: score_b
+        description: "Gain de B pour ce tour"
+      - name: cumulative_score_a
+        description: "Score cumulé de A depuis le début du match"
+      - name: cumulative_score_b
+        description: "Score cumulé de B depuis le début du match"
+      - name: justification_a
+        description: "Justification textuelle de l'agent IA (null pour les stratégies codées)"
+      - name: justification_b
+        description: "Justification textuelle de l'agent IA"
+
+  - name: stg_turns
+    description: "Silver : tours nettoyés avec colonnes dérivées"
+
+  - name: stg_matches
+    description: "Silver : agrégats par match"
+
+  - name: int_behavior
+    description: "Silver : indicateurs comportementaux (pardon, représailles, fenêtres glissantes)"
+
+  - name: tournament_summary
+    description: "Gold : classement final des stratégies"
+    columns:
+      - name: strategy
+        description: "Nom de la stratégie"
+      - name: total_score
+        description: "Score total sur tous les matchs"
+      - name: avg_coop_rate
+        description: "Taux de coopération moyen"
+      - name: n_wins
+        description: "Nombre de victoires"
+      - name: rank
+        description: "Rang dans le classement (1 = meilleur)"
+
+  - name: matchup_matrix
+    description: "Gold : matrice de confrontation croisée entre toutes les paires"
+
+  - name: behavioral_drift
+    description: "Gold : évolution du comportement par tranche de 100 tours"
+
+  - name: forgiveness_index
+    description: "Gold : index de clémence par stratégie"
+    columns:
+      - name: forgiveness_index
+        description: "Probabilité de coopérer après avoir été trahi (0-1)"
+      - name: behavior_class
+        description: "Classification : très_clément / modéré / vindicatif / implacable"
